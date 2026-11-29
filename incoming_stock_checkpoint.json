@@ -26464,6 +26464,17 @@
         }
     },
     "29-Nov-2026": {
+        "AS01RC2620": {
+            "KD 50 Whiskey": {
+                "375ml": 160,
+                "750ml": 200
+            },
+            "KD 50 White Whiskey": {
+                "375ml": 20,
+                "750ml": 20
+            },
+            "_TelegramSupplier": "Saaran Industries"
+        },
         "AS03BC8122": {
             "Masti Special": {
                 "CA": 700
