@@ -27694,6 +27694,30 @@
         }
     },
     "30-Nov-2026": {
+        "AS02CC8645": {
+            "Iconiq Hippy": {
+                "180ml": 150
+            },
+            "Iconiq Vodka": {
+                "375ml": 75,
+                "750ml": 25
+            },
+            "Officer's Choice": {
+                "750ml": 50
+            },
+            "Officer's Choice pet": {
+                "180ml": 150,
+                "375ml": 25
+            },
+            "Sterling B7": {
+                "180ml": 5
+            },
+            "Sterling Reserve B7 Blended": {
+                "375ml": 10,
+                "750ml": 10
+            },
+            "_TelegramSupplier": "Allied Blenders And Distillers Limited Tieup With Saaran Industries"
+        },
         "AS15AC6705": {
             "100 Pipers": {
                 "180ml": 4,
