@@ -27693,6 +27693,42 @@
             "_TelegramSupplier": "Devans Modern Breweries Ltd. Tie Up With Aether Breweries Llp"
         }
     },
+    "30-Nov-2026": {
+        "AS15AC6705": {
+            "100 Pipers": {
+                "180ml": 4,
+                "375ml": 5,
+                "750ml": 5
+            },
+            "100 Pipers 12 Yrs": {
+                "750ml": 6
+            },
+            "Blender's Pride Exclusive": {
+                "180ml": 25,
+                "375ml": 25
+            },
+            "Blender's Pride Reserve": {
+                "180ml": 20,
+                "375ml": 20,
+                "750ml": 15
+            },
+            "Royal Stag": {
+                "180ml": 200,
+                "750ml": 60
+            },
+            "Royal Stag Barrel": {
+                "180ml": 40,
+                "375ml": 20,
+                "750ml": 40
+            },
+            "Xclamation Whiskey": {
+                "180ml": 30,
+                "375ml": 20,
+                "750ml": 15
+            },
+            "_TelegramSupplier": "Pernod Ricard India Pvt. Ltd. Tie Up With Aroma India Pvt. Ltd."
+        }
+    },
     "30-Oct-2026": {
         "AS01KC6808": {
             "McDowell's Double Oak Barrel": {
