@@ -27694,6 +27694,18 @@
         }
     },
     "30-Nov-2026": {
+        "AS01LC3227": {
+            "J & B": {
+                "750ml": 25
+            },
+            "JW Double Black": {
+                "750ml": 5
+            },
+            "JW Red Label": {
+                "750ml": 50
+            },
+            "_TelegramSupplier": "United Spirits Limited"
+        },
         "AS01NC1686": {
             "Imperial Black": {
                 "180ml": 200,
@@ -27870,6 +27882,26 @@
                 "750ml": 15
             },
             "_TelegramSupplier": "Pernod Ricard India Pvt. Ltd. Tie Up With Aroma India Pvt. Ltd."
+        },
+        "NL01AE7158": {
+            "Director's Special Regal": {
+                "180ml": 20
+            },
+            "McDowell's Rum": {
+                "180ml": 200,
+                "750ml": 100
+            },
+            "Royal Challenge": {
+                "180ml": 140,
+                "375ml": 30,
+                "750ml": 30
+            },
+            "Signature": {
+                "180ml": 10,
+                "375ml": 10,
+                "750ml": 10
+            },
+            "_TelegramSupplier": "United Spirit Limited Tieup Holder Of BBBPL"
         }
     },
     "30-Oct-2026": {
