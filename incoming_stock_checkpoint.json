@@ -27694,6 +27694,18 @@
         }
     },
     "30-Nov-2026": {
+        "AS01NC1686": {
+            "Imperial Black": {
+                "180ml": 200,
+                "375ml": 75
+            },
+            "Imperial Blue": {
+                "180ml": 175,
+                "375ml": 75,
+                "750ml": 25
+            },
+            "_TelegramSupplier": "Tilaknagar Industries Ltd. Tie Up With NEDPL"
+        },
         "AS02CC8645": {
             "Iconiq Hippy": {
                 "180ml": 150
