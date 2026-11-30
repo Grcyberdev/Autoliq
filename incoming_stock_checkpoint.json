@@ -27706,6 +27706,46 @@
             },
             "_TelegramSupplier": "Tilaknagar Industries Ltd. Tie Up With NEDPL"
         },
+        "AS01PC1716": {
+            "Bacardi Limon Rum": {
+                "180ml": 15,
+                "375ml": 15,
+                "750ml": 5
+            },
+            "Bacardi Mango Chilli Rum": {
+                "180ml": 10,
+                "375ml": 10,
+                "750ml": 5
+            },
+            "Bombay Sapphire Gin": {
+                "750ml": 5,
+                "Quarter": 1
+            },
+            "Breezer Blackberry": {
+                "Stubby": 15
+            },
+            "Breezer Blueberry": {
+                "Stubby": 14
+            },
+            "Breezer Cranberry": {
+                "Stubby": 15
+            },
+            "Breezer Jamaican": {
+                "Stubby": 25
+            },
+            "Dewar's Portuguese Smooth": {
+                "Full": 3
+            },
+            "Dewar's White Label": {
+                "180ml": 1,
+                "375ml": 2,
+                "750ml": 5
+            },
+            "William Lawson": {
+                "750ml": 4
+            },
+            "_TelegramSupplier": "Bacardi India Pvt. Ltd."
+        },
         "AS01VC5877": {
             "ARAUCO SAUVIGNON BLANC WHITE WINE": {
                 "750ml": 1
@@ -27765,6 +27805,37 @@
                 "750ml": 10
             },
             "_TelegramSupplier": "Allied Blenders And Distillers Limited Tieup With Saaran Industries"
+        },
+        "AS02CC8948": {
+            "After Dark": {
+                "180ml": 110,
+                "375ml": 50,
+                "750ml": 35
+            },
+            "Magic Moments": {
+                "180ml": 100,
+                "375ml": 30
+            },
+            "Magic Moments Aam Panna Vodka": {
+                "180ml": 35,
+                "375ml": 25,
+                "750ml": 15
+            },
+            "Magic Moments Green Apple": {
+                "180ml": 55,
+                "375ml": 15,
+                "750ml": 5
+            },
+            "Magic Moments Jamun": {
+                "180ml": 20,
+                "375ml": 5
+            },
+            "Magic Moments Lemon": {
+                "180ml": 35,
+                "375ml": 10,
+                "750ml": 5
+            },
+            "_TelegramSupplier": "Radico Khaitan Limited Tie Up With Pragati Liquor Industries"
         },
         "AS15AC6705": {
             "100 Pipers": {
