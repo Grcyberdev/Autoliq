@@ -18,6 +18,14 @@
         }
     },
     "01-Dec-2026": {
+        "AS01GC6794": {
+            "AC Black Luxury": {
+                "180ml": 725,
+                "375ml": 100,
+                "750ml": 75
+            },
+            "_TelegramSupplier": "Raizel Industries Tie Up Holder On Behalf Of JIL"
+        },
         "AS03BC8122": {
             "Masti Special": {
                 "CA": 700
@@ -42,6 +50,14 @@
                 "750ml": 2
             },
             "_TelegramSupplier": "Pernod Ricard India Private Limited"
+        },
+        "NL01AF3950": {
+            "Old Monk Vatted": {
+                "180ml": 500,
+                "375ml": 200,
+                "750ml": 100
+            },
+            "_TelegramSupplier": "Anjali Alco Brew LLP Tieup With Himalayan Distillery"
         }
     },
     "01-Jan-2026": {
