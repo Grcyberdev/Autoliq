@@ -27787,11 +27787,11 @@
             "_TelegramSupplier": "Bacardi India Pvt. Ltd."
         },
         "AS01VC5877": {
-            "ARAUCO SAUVIGNON BLANC WHITE WINE": {
-                "750ml": 1
-            },
             "Arauco Merlot Red Wine": {
                 "750ml": 4
+            },
+            "Arauco Sauvignon Blanc White Wine": {
+                "750ml": 1
             },
             "Glenmorangie 12": {
                 "Full": 2
@@ -27814,11 +27814,11 @@
                 "750ml": 5,
                 "Half": 5
             },
-            "TWO OCEANS CHARDONNAY DRY WHITE WINE": {
-                "750ml": 2
-            },
             "Toki Suntory": {
                 "Full": 2
+            },
+            "Two Oceans Chardonnay White Wine": {
+                "750ml": 2
             },
             "_TelegramSupplier": "Axis Enterprises"
         },
