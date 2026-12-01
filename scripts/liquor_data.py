@@ -472,6 +472,8 @@ LIQUOR_NAME_MAPPING = {
     "CLASSIC REINA CHARDONNAY": "Classic Reina Chardonnay",
     "CLASSIC REINA MERLOT": "Classic Reina Merlot",
     "BOTTEGA GOLD PROSECCO SPARKLING WINE": "Bottega Gold Prosecco Wine",
+    "ARAUCO SAUVIGNON BLANC WHITE WINE": "Arauco Sauvignon Blanc White Wine",
+    "TWO OCEANS CHARDONNAY DRY WHITE WINE": "Two Oceans Chardonnay White Wine",
     
 
 
