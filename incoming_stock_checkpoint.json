@@ -17,6 +17,27 @@
             }
         }
     },
+    "01-Dec-2026": {
+        "AS25FC2026": {
+            "Ballantines": {
+                "750ml": 10
+            },
+            "Jameson": {
+                "750ml": 15
+            },
+            "Xclamation Rum": {
+                "180ml": 1,
+                "375ml": 5,
+                "750ml": 5
+            },
+            "Xclamation Vodka": {
+                "180ml": 6,
+                "375ml": 2,
+                "750ml": 2
+            },
+            "_TelegramSupplier": "Pernod Ricard India Private Limited"
+        }
+    },
     "01-Jan-2026": {
         "AS01SC9371": {
             "Jameson": {
