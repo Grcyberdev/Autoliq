@@ -247,6 +247,27 @@
         }
     },
     "02-Dec-2026": {
+        "AS01RC4395": {
+            "Old Monk Coffee": {
+                "180ml": 10,
+                "375ml": 5,
+                "750ml": 5
+            },
+            "Old Monk Gold Reserve": {
+                "180ml": 10,
+                "375ml": 10,
+                "750ml": 10
+            },
+            "Old Monk The Legend": {
+                "180ml": 5
+            },
+            "Old Monk Vatted": {
+                "180ml": 400,
+                "375ml": 250,
+                "750ml": 95
+            },
+            "_TelegramSupplier": "Anjali Alco Brew LLP Tieup With Himalayan Distillery"
+        },
         "AS03BC5273": {
             "Rhino No 1": {
                 "CA": 200,
