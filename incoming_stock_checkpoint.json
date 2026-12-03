@@ -861,12 +861,94 @@
             },
             "_TelegramSupplier": "United Spirits Limited"
         },
+        "AS01TC2295": {
+            "Black Dog Centenary": {
+                "180ml": 2,
+                "750ml": 1
+            },
+            "Black Dog Triple Gold": {
+                "180ml": 4,
+                "375ml": 3
+            },
+            "JW Black Label": {
+                "750ml": 15,
+                "Quarter": 10
+            },
+            "JW Blonde": {
+                "Full": 5,
+                "Quarter": 5
+            },
+            "JW Gold Label": {
+                "Full": 2
+            },
+            "JW Red Label": {
+                "375ml": 10,
+                "750ml": 20
+            },
+            "Royal Challenge American Pride": {
+                "180ml": 5,
+                "375ml": 5
+            },
+            "Singleton 12 Yrs": {
+                "Full": 3
+            },
+            "Smirnoff Minty Jamun Vodka": {
+                "180ml": 15,
+                "750ml": 5
+            },
+            "Smirnoff Mirchi Mango": {
+                "180ml": 25
+            },
+            "Tanqueray Gin": {
+                "750ml": 5
+            },
+            "Vat 69": {
+                "180ml": 3,
+                "375ml": 2
+            },
+            "_TelegramSupplier": "United Spirits Limited"
+        },
         "ML10B9375": {
             "McDowell's Rum": {
                 "180ml": 600,
                 "750ml": 300
             },
             "_TelegramSupplier": "United Spirits Ltd. Tie Up Holder Of Spey Bottlers Pvt. Ltd."
+        },
+        "NL01AF7494": {
+            "100 Pipers": {
+                "180ml": 5,
+                "375ml": 5,
+                "750ml": 5
+            },
+            "Blender's Pride Exclusive": {
+                "180ml": 30,
+                "375ml": 10,
+                "750ml": 20
+            },
+            "Blender's Pride Reserve": {
+                "180ml": 30,
+                "375ml": 25,
+                "750ml": 10
+            },
+            "Oaken Glow": {
+                "375ml": 30,
+                "750ml": 20
+            },
+            "Royal Stag": {
+                "180ml": 185,
+                "375ml": 100
+            },
+            "Royal Stag Barrel": {
+                "180ml": 30,
+                "375ml": 10,
+                "750ml": 10
+            },
+            "Xclamation Whiskey": {
+                "375ml": 15,
+                "750ml": 10
+            },
+            "_TelegramSupplier": "Pernod Ricard India Pvt. Ltd. Tie Up With Aroma India Pvt. Ltd."
         }
     },
     "03-Feb-2026": {
