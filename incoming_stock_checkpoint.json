@@ -742,6 +742,33 @@
             }
         }
     },
+    "03-Dec-2026": {
+        "AS01MC3440": {
+            "Antiquity Blue Ultra": {
+                "180ml": 5
+            },
+            "Director's Special Black": {
+                "180ml": 55,
+                "375ml": 35,
+                "750ml": 20
+            },
+            "McDowell's Rum": {
+                "180ml": 150,
+                "375ml": 150
+            },
+            "Royal Challenge": {
+                "180ml": 50,
+                "375ml": 25,
+                "750ml": 25
+            },
+            "Signature": {
+                "180ml": 15,
+                "375ml": 10,
+                "750ml": 10
+            },
+            "_TelegramSupplier": "United Spirit Limited Tieup Holder Of BBBPL"
+        }
+    },
     "03-Feb-2026": {
         "AS02CC8463": {
             "McDowell's Rum": {
