@@ -743,6 +743,39 @@
         }
     },
     "03-Dec-2026": {
+        "AS01EC6089": {
+            "Iconiq Hippy": {
+                "180ml": 100
+            },
+            "Iconiq Vodka": {
+                "375ml": 50,
+                "750ml": 20
+            },
+            "Officer's Choice": {
+                "750ml": 55
+            },
+            "Officer's Choice Blue": {
+                "180ml": 20,
+                "375ml": 10,
+                "750ml": 20
+            },
+            "Officer's Choice pet": {
+                "180ml": 125,
+                "375ml": 25
+            },
+            "Sterling B7": {
+                "180ml": 35
+            },
+            "Sterling Reserve B7 Blended": {
+                "375ml": 20,
+                "750ml": 5
+            },
+            "The Indian Edit Whiskey": {
+                "180ml": 10,
+                "750ml": 5
+            },
+            "_TelegramSupplier": "Allied Blenders And Distillers Limited Tieup With Saaran Industries"
+        },
         "AS01MC3440": {
             "Antiquity Blue Ultra": {
                 "180ml": 5
