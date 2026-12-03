@@ -801,6 +801,66 @@
             },
             "_TelegramSupplier": "United Spirit Limited Tieup Holder Of BBBPL"
         },
+        "AS01NC1686": {
+            "Imperial Black": {
+                "180ml": 200,
+                "375ml": 25,
+                "750ml": 25
+            },
+            "Imperial Blue": {
+                "180ml": 200,
+                "375ml": 50,
+                "750ml": 50
+            },
+            "_TelegramSupplier": "Tilaknagar Industries Ltd. Tie Up With NEDPL"
+        },
+        "AS01NC6417": {
+            "Black Dog Centenary": {
+                "180ml": 2,
+                "750ml": 1
+            },
+            "Black Dog Triple Gold": {
+                "180ml": 4,
+                "375ml": 3
+            },
+            "JW Black Label": {
+                "750ml": 15,
+                "Quarter": 10
+            },
+            "JW Blonde": {
+                "Full": 5,
+                "Quarter": 5
+            },
+            "JW Gold Label": {
+                "Full": 2
+            },
+            "JW Red Label": {
+                "375ml": 10,
+                "750ml": 20
+            },
+            "Royal Challenge American Pride": {
+                "180ml": 5,
+                "375ml": 5
+            },
+            "Singleton 12 Yrs": {
+                "Full": 3
+            },
+            "Smirnoff Minty Jamun Vodka": {
+                "180ml": 15,
+                "750ml": 5
+            },
+            "Smirnoff Mirchi Mango": {
+                "180ml": 25
+            },
+            "Tanqueray Gin": {
+                "750ml": 5
+            },
+            "Vat 69": {
+                "180ml": 3,
+                "375ml": 2
+            },
+            "_TelegramSupplier": "United Spirits Limited"
+        },
         "ML10B9375": {
             "McDowell's Rum": {
                 "180ml": 600,
