@@ -908,6 +908,14 @@
             },
             "_TelegramSupplier": "United Spirits Limited"
         },
+        "AS03CC8606": {
+            "Lords Whiskey": {
+                "180ml": 50,
+                "375ml": 150,
+                "750ml": 150
+            },
+            "_TelegramSupplier": "Associated Alcohol And Beverages Company"
+        },
         "ML10B9375": {
             "McDowell's Rum": {
                 "180ml": 600,
