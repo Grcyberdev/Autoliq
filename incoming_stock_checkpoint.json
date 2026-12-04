@@ -1664,6 +1664,29 @@
             },
             "_TelegramSupplier": "Anheuser Busch Inbev India Limited"
         },
+        "AS01RC7753": {
+            "Antiquity Blue Ultra": {
+                "180ml": 10,
+                "375ml": 10,
+                "750ml": 10
+            },
+            "Director's Special Black": {
+                "180ml": 150,
+                "375ml": 45,
+                "750ml": 15
+            },
+            "Royal Challenge": {
+                "180ml": 170,
+                "375ml": 75,
+                "750ml": 25
+            },
+            "Signature": {
+                "180ml": 10,
+                "375ml": 15,
+                "750ml": 15
+            },
+            "_TelegramSupplier": "United Spirit Limited Tieup Holder Of BBBPL"
+        },
         "AS01TC6107": {
             "Amrut Two Indies Rum": {
                 "750ml": 15
@@ -1692,6 +1715,19 @@
                 "750ml": 200
             },
             "_TelegramSupplier": "United Spirits Ltd. Tie Up Holder Of Spey Bottlers Pvt. Ltd."
+        },
+        "WB23L4499": {
+            "Imperial Black": {
+                "180ml": 150,
+                "375ml": 75,
+                "750ml": 25
+            },
+            "Imperial Blue": {
+                "180ml": 200,
+                "375ml": 75,
+                "750ml": 25
+            },
+            "_TelegramSupplier": "Tilaknagar Industries Ltd. Tie Up With NEDPL"
         }
     },
     "04-Feb-2026": {
