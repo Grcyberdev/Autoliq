@@ -1627,6 +1627,57 @@
                 "Bottle": 1400
             },
             "_TelegramSupplier": "United Breweries Ltd. Tie Up With Sunit Breweries Pvt. Ltd."
+        },
+        "AS01FC0045": {
+            "Iconiq Hippy": {
+                "180ml": 125
+            },
+            "Iconiq Vodka": {
+                "375ml": 25
+            },
+            "Jolly Roger Rum": {
+                "180ml": 35,
+                "375ml": 15
+            },
+            "Officer's Choice pet": {
+                "180ml": 260
+            },
+            "Sterling Reserve B7 Blended": {
+                "180ml": 20,
+                "375ml": 15,
+                "750ml": 5
+            },
+            "_TelegramSupplier": "Allied Blenders And Distillers Limited Tieup With Saaran Industries"
+        },
+        "AS01JC3625": {
+            "Budweiser": {
+                "Can": 200
+            },
+            "Budweiser Magnum": {
+                "Can": 150
+            },
+            "Corona": {
+                "Pint": 30
+            },
+            "Hoegaarden Witbier": {
+                "Pint": 20
+            },
+            "_TelegramSupplier": "Anheuser Busch Inbev India Limited"
+        },
+        "AS01TC6107": {
+            "Amrut Two Indies Rum": {
+                "750ml": 15
+            },
+            "Amrut's Maqintosh": {
+                "750ml": 12
+            },
+            "FIREBALL CINNAMON FLAVOURED WHISKY": {
+                "750ml": 5
+            },
+            "PAUL JOHN INDIAN SINGLE MALT WHISKY NIRVANA UNPEATED": {
+                "750ml": 5
+            },
+            "_TelegramSupplier": "Parsan Brothers"
         }
     },
     "04-Feb-2026": {
