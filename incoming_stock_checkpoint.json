@@ -2444,6 +2444,28 @@
             },
             "_TelegramSupplier": "Tilaknagar Industries Ltd. Tie Up With NEDPL"
         },
+        "AS01KC7088": {
+            "After Dark": {
+                "180ml": 70,
+                "375ml": 40,
+                "750ml": 20
+            },
+            "Magic Moments": {
+                "180ml": 40,
+                "375ml": 25,
+                "750ml": 15
+            },
+            "Magic Moments Jamun": {
+                "180ml": 25,
+                "375ml": 10
+            },
+            "Magic Moments Lemon": {
+                "180ml": 30,
+                "375ml": 20,
+                "750ml": 5
+            },
+            "_TelegramSupplier": "Radico Khaitan Limited Tie Up With Pragati Liquor Industries"
+        },
         "AS01LC6322": {
             "Blender's Pride Exclusive": {
                 "180ml": 30,
