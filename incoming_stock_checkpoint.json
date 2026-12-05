@@ -2502,6 +2502,17 @@
                 "Can": 25
             },
             "_TelegramSupplier": "United Breweries Ltd. Tie Up With Sunit Breweries Pvt. Ltd."
+        },
+        "NL01AF5037": {
+            "McDowell's No 1 Old": {
+                "180ml": 300,
+                "375ml": 65,
+                "750ml": 35
+            },
+            "McDowell's Rum": {
+                "750ml": 150
+            },
+            "_TelegramSupplier": "United Spirits Ltd. Tie Up Holder Of Spey Bottlers Pvt. Ltd."
         }
     },
     "05-Feb-2026": {
