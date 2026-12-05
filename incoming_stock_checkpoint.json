@@ -2433,6 +2433,17 @@
             },
             "_TelegramSupplier": "Allied Blenders And Distillers Limited Tieup With Saaran Industries"
         },
+        "AS01HC0109": {
+            "Imperial Black": {
+                "180ml": 150
+            },
+            "Imperial Blue": {
+                "180ml": 325,
+                "375ml": 50,
+                "750ml": 25
+            },
+            "_TelegramSupplier": "Tilaknagar Industries Ltd. Tie Up With NEDPL"
+        },
         "AS01LC6322": {
             "Blender's Pride Exclusive": {
                 "180ml": 30,
@@ -2532,6 +2543,16 @@
                 "750ml": 150
             },
             "_TelegramSupplier": "United Spirits Ltd. Tie Up Holder Of Spey Bottlers Pvt. Ltd."
+        },
+        "RJ52GA1125": {
+            "CARLSBERG PREMIUM ELEPHANT STRONG BEER": {
+                "Bottle": 400,
+                "Can": 300
+            },
+            "Tuborg Strong Supreme": {
+                "Bottle": 500
+            },
+            "_TelegramSupplier": "Carlsberg India Ltd. Tie Up With Brahmaputra Breweries Llp"
         }
     },
     "05-Feb-2026": {
