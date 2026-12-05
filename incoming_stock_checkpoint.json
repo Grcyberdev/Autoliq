@@ -2407,6 +2407,35 @@
             }
         }
     },
+    "05-Dec-2026": {
+        "AS03BC5273": {
+            "Rhino No 1": {
+                "CA": 130
+            },
+            "Rhino Whiskey": {
+                "CA": 100,
+                "CS": 50
+            },
+            "_TelegramSupplier": "Associated Alcohol And Beverages Company"
+        },
+        "AS03CC9680": {
+            "Kingfisher Lager": {
+                "Can": 180,
+                "Pint": 25
+            },
+            "Kingfisher Original Strong": {
+                "Bottle": 275
+            },
+            "Kingfisher Ultra": {
+                "Bottle": 150,
+                "Can": 25
+            },
+            "Kingfisher Ultra Max": {
+                "Can": 25
+            },
+            "_TelegramSupplier": "United Breweries Ltd. Tie Up With Sunit Breweries Pvt. Ltd."
+        }
+    },
     "05-Feb-2026": {
         "AS01KC7912": {
             "DSP": {
