@@ -4638,6 +4638,74 @@
         }
     },
     "07-Dec-2026": {
+        "AS01MC3444": {
+            "Bacardi Limon Rum": {
+                "180ml": 40,
+                "375ml": 20,
+                "750ml": 10
+            },
+            "Bacardi Mango Chilli Rum": {
+                "180ml": 10,
+                "375ml": 10,
+                "750ml": 5
+            },
+            "Bacardi White Rum": {
+                "180ml": 12,
+                "375ml": 8,
+                "750ml": 10
+            },
+            "Black By Bacardi Rum": {
+                "180ml": 20,
+                "375ml": 10,
+                "750ml": 15
+            },
+            "Breezer Blackberry": {
+                "Stubby": 20
+            },
+            "Breezer Blueberry": {
+                "Stubby": 20
+            },
+            "Breezer Bold Guava Chilli": {
+                "Stubby": 5
+            },
+            "Breezer Bold Lime & Lager": {
+                "Stubby": 5
+            },
+            "Breezer Cranberry": {
+                "Stubby": 50
+            },
+            "Breezer Jamaican": {
+                "Stubby": 40
+            },
+            "Breezer Watermelon": {
+                "Stubby": 8
+            },
+            "Camino Tequila": {
+                "750ml": 5
+            },
+            "Dewar's Portuguese Smooth": {
+                "Full": 5
+            },
+            "Dewar's White Label": {
+                "180ml": 2,
+                "375ml": 1,
+                "750ml": 5
+            },
+            "Grey Goose": {
+                "Full": 5
+            },
+            "Teeling Single Malt": {
+                "Full": 1
+            },
+            "Teeling Whiskey": {
+                "Full": 3
+            },
+            "William Lawson": {
+                "180ml": 2,
+                "750ml": 3
+            },
+            "_TelegramSupplier": "Bacardi India Pvt. Ltd."
+        },
         "AS01NC0393": {
             "Royal Stag": {
                 "180ml": 500,
