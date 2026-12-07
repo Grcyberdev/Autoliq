@@ -310,6 +310,7 @@ LIQUOR_NAME_MAPPING = {
     "KINGFISHER ULTRA MAX SUPER PREMIUM STRONG BEER": "Kingfisher Ultra Max Old",
     "SIMBA WILD JUNGLE PREMIUM EXTRA STRONG BEER": "Simba Wild Jungle",
     "STOK STRONG FINE BEER": "Stok Strong", 
+    "CARLSBERG PREMIUM ELEPHANT STRONG BEER": "Carlsberg Strong",
     
      
     
