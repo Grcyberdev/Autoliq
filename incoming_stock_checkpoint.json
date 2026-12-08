@@ -5907,6 +5907,30 @@
             },
             "_TelegramSupplier": "Anheuser Busch Inbev India Limited"
         },
+        "AS01JC3460": {
+            "Director's Special Black": {
+                "180ml": 75,
+                "375ml": 25,
+                "750ml": 10
+            },
+            "Director's Special Regal": {
+                "180ml": 25
+            },
+            "McDowell's Rum": {
+                "180ml": 200
+            },
+            "Royal Challenge": {
+                "180ml": 85,
+                "375ml": 50,
+                "750ml": 40
+            },
+            "Signature": {
+                "180ml": 15,
+                "375ml": 15,
+                "750ml": 10
+            },
+            "_TelegramSupplier": "United Spirit Limited Tieup Holder Of BBBPL"
+        },
         "AS01KC7529": {
             "Imperial Black": {
                 "180ml": 150,
