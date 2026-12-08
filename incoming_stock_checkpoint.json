@@ -5907,6 +5907,62 @@
             },
             "_TelegramSupplier": "Anheuser Busch Inbev India Limited"
         },
+        "AS01LC4235": {
+            "Iconiq Hippy": {
+                "180ml": 300
+            },
+            "Iconiq Vodka": {
+                "375ml": 35,
+                "750ml": 40
+            },
+            "Jolly Roger Rum": {
+                "180ml": 25,
+                "375ml": 25,
+                "750ml": 15
+            },
+            "Officer's Choice Blue": {
+                "180ml": 20,
+                "375ml": 5
+            },
+            "Sterling Reserve B7 Blended": {
+                "180ml": 20,
+                "375ml": 5
+            },
+            "The Indian Edit Whiskey": {
+                "750ml": 10
+            },
+            "_TelegramSupplier": "Allied Blenders And Distillers Limited Tieup With Saaran Industries"
+        },
+        "AS01MC3480": {
+            "Blender's Pride Exclusive": {
+                "180ml": 45,
+                "375ml": 45,
+                "750ml": 30
+            },
+            "Blender's Pride Reserve": {
+                "180ml": 20,
+                "375ml": 20,
+                "750ml": 10
+            },
+            "Oaken Glow": {
+                "375ml": 10,
+                "750ml": 10
+            },
+            "Royal Stag": {
+                "180ml": 100,
+                "375ml": 50,
+                "750ml": 120
+            },
+            "Royal Stag Barrel": {
+                "180ml": 40,
+                "375ml": 25,
+                "750ml": 10
+            },
+            "Royal Stag Double Dark": {
+                "375ml": 15
+            },
+            "_TelegramSupplier": "Pernod Ricard India Pvt. Ltd. Tie Up With Aroma India Pvt. Ltd."
+        },
         "AS01TC6107": {
             "Amrut's Maqintosh": {
                 "180ml": 15,
@@ -5919,6 +5975,16 @@
                 "750ml": 5
             },
             "_TelegramSupplier": "Parsan Brothers"
+        },
+        "AS25BC9705": {
+            "Officer's Choice": {
+                "750ml": 75
+            },
+            "Officer's Choice pet": {
+                "180ml": 400,
+                "375ml": 25
+            },
+            "_TelegramSupplier": "Allied Blenders And Distillers Limited Tieup With Saaran Industries"
         },
         "NL01AE7158": {
             "Godfather Select": {
