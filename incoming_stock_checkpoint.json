@@ -5896,6 +5896,17 @@
         }
     },
     "08-Dec-2026": {
+        "AS01FC6139": {
+            "Budweiser": {
+                "Bottle": 100,
+                "Can": 150
+            },
+            "Budweiser Magnum": {
+                "Bottle": 100,
+                "Can": 50
+            },
+            "_TelegramSupplier": "Anheuser Busch Inbev India Limited"
+        },
         "AS01TC6107": {
             "Amrut's Maqintosh": {
                 "180ml": 15,
@@ -5908,6 +5919,35 @@
                 "750ml": 5
             },
             "_TelegramSupplier": "Parsan Brothers"
+        },
+        "NL01AF5037": {
+            "Golden Oak": {
+                "180ml": 5,
+                "750ml": 5
+            },
+            "Old Monk Amber": {
+                "750ml": 5
+            },
+            "Old Monk Coffee": {
+                "180ml": 25,
+                "375ml": 25,
+                "750ml": 5
+            },
+            "Old Monk Gold Reserve": {
+                "180ml": 10,
+                "375ml": 5,
+                "750ml": 10
+            },
+            "Old Monk The Legend": {
+                "180ml": 10,
+                "750ml": 15
+            },
+            "Old Monk Vatted": {
+                "180ml": 480,
+                "375ml": 100,
+                "750ml": 100
+            },
+            "_TelegramSupplier": "Anjali Alco Brew LLP Tieup With Himalayan Distillery"
         }
     },
     "08-Jan-2026": {
