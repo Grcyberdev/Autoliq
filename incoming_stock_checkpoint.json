@@ -5907,6 +5907,28 @@
             },
             "_TelegramSupplier": "Anheuser Busch Inbev India Limited"
         },
+        "AS01KC7529": {
+            "Imperial Black": {
+                "180ml": 150,
+                "375ml": 75,
+                "750ml": 25
+            },
+            "Imperial Blue": {
+                "180ml": 200,
+                "375ml": 25,
+                "750ml": 25
+            },
+            "Mansion House": {
+                "180ml": 20,
+                "375ml": 10,
+                "750ml": 10
+            },
+            "Mansion House Brandy": {
+                "180ml": 5,
+                "750ml": 5
+            },
+            "_TelegramSupplier": "Tilaknagar Industries Ltd. Tie-Up With Centenary Distilleries Pvt. Ltd."
+        },
         "AS01LC4235": {
             "Iconiq Hippy": {
                 "180ml": 300
@@ -5974,7 +5996,12 @@
             "Paul John Nirvana Single Malt": {
                 "750ml": 5
             },
-            "_TelegramSupplier": "Parsan Brothers"
+            "Rockford Reserve": {
+                "180ml": 20,
+                "375ml": 20,
+                "750ml": 20
+            },
+            "_TelegramSupplier": "Modi Distillery IMFL Wholesale Warehouse"
         },
         "AS25BC9705": {
             "Officer's Choice": {
