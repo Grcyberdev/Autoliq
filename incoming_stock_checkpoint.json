@@ -6712,6 +6712,25 @@
             }
         }
     },
+    "09-Dec-2026": {
+        "AS01JC8815": {
+            "Six Fields Blanche": {
+                "Keg": 60
+            },
+            "Six Fields Brute": {
+                "Bottle": 15,
+                "Can": 10
+            },
+            "Six Fields Cult": {
+                "Can": 25
+            },
+            "Six Fields Pilsner": {
+                "Bottle": 5,
+                "Can": 5
+            },
+            "_TelegramSupplier": "Devans Modern Breweries Ltd."
+        }
+    },
     "09-Feb-2026": {
         "AS01EC6249": {
             "Antiquity Blue Ultra": {
