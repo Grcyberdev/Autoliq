@@ -6738,6 +6738,12 @@
             },
             "_TelegramSupplier": "Anjali Alco Brew LLP Tieup With Himalayan Distillery"
         },
+        "AS02BC0186": {
+            "Kingfisher Original Strong": {
+                "Bottle": 1400
+            },
+            "_TelegramSupplier": "United Breweries Ltd. Tie Up With Sunit Breweries Pvt. Ltd."
+        },
         "AS03BC8344": {
             "Masti": {
                 "CA": 400,
@@ -6795,6 +6801,22 @@
                 "750ml": 5
             },
             "_TelegramSupplier": "United Spirits Limited"
+        },
+        "AS32GC4703": {
+            "Absolut Raspberry": {
+                "750ml": 5
+            },
+            "Jameson": {
+                "750ml": 50
+            },
+            "_TelegramSupplier": "Pernod Ricard India Private Limited"
+        },
+        "NL01AF3950": {
+            "McDowell's Rum": {
+                "180ml": 700,
+                "375ml": 200
+            },
+            "_TelegramSupplier": "United Spirit Limited Tieup Holder Of BBBPL"
         },
         "NL01AL1809": {
             "Imperial Black": {
