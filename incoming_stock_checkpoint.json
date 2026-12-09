@@ -6713,6 +6713,40 @@
         }
     },
     "09-Dec-2026": {
+        "AS01FC5089": {
+            "8 PM Premium Black": {
+                "180ml": 15
+            },
+            "After Dark": {
+                "180ml": 190,
+                "375ml": 20,
+                "750ml": 15
+            },
+            "Magic Moments": {
+                "180ml": 60,
+                "375ml": 30,
+                "750ml": 10
+            },
+            "Magic Moments Aam Panna Vodka": {
+                "180ml": 15,
+                "375ml": 10
+            },
+            "Magic Moments Green Apple": {
+                "180ml": 50,
+                "375ml": 20,
+                "750ml": 5
+            },
+            "Magic Moments Jamun": {
+                "180ml": 35,
+                "375ml": 15
+            },
+            "Magic Moments Lemon": {
+                "180ml": 35,
+                "375ml": 20,
+                "750ml": 5
+            },
+            "_TelegramSupplier": "Radico Khaitan Limited Tie Up With Pragati Liquor Industries"
+        },
         "AS01JC8815": {
             "Six Fields Blanche": {
                 "Keg": 60
