@@ -7997,6 +7997,13 @@
         }
     },
     "10-Dec-2026": {
+        "AS01KC2111": {
+            "KD 50 Whiskey": {
+                "375ml": 200,
+                "750ml": 200
+            },
+            "_TelegramSupplier": "Saaran Industries"
+        },
         "AS01MC1021": {
             "Imperial Blue": {
                 "180ml": 350,
