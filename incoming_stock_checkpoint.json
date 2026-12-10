@@ -8015,6 +8015,14 @@
             },
             "_TelegramSupplier": "Northern Spirits Ltd."
         },
+        "AS03BC5273": {
+            "Lords Whiskey": {
+                "180ml": 50,
+                "375ml": 150,
+                "750ml": 150
+            },
+            "_TelegramSupplier": "Associated Alcohol And Beverages Company"
+        },
         "AS03BC8122": {
             "Masti No. 1": {
                 "CS": 50
