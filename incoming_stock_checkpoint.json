@@ -9188,6 +9188,20 @@
         }
     },
     "11-Dec-2026": {
+        "AS01FC6159": {
+            "Budweiser": {
+                "Bottle": 50,
+                "Can": 150
+            },
+            "Budweiser Magnum": {
+                "Bottle": 50,
+                "Can": 125
+            },
+            "Corona": {
+                "Pint": 25
+            },
+            "_TelegramSupplier": "Anheuser Busch Inbev India Limited"
+        },
         "AS01NC9904": {
             "8 PM Premium Black": {
                 "180ml": 10,
