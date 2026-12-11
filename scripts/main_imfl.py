@@ -88,8 +88,12 @@ if not PORTAL_URL or not USERNAME or not PASSWORD:
 SPREADSHEET_NAME = "Liqour Stock Data"
 WORKSHEET_NAME = "Truck Endorsements" # <-- This is for IMFL
 
-# --- UPDATED: Define expected headers (No PassNumber, include Bifurcation) ---
-EXPECTED_HEADERS = ["DateofEndorsement", "Supplier", "TruckNumber", "LiqourTypes", "TotalQuantity", "Status", "DateArrived", "DateCompleted", "Bifurcation"]
+# --- UPDATED: Include Bifurcation, PermitNumber, and PassNumber ---
+EXPECTED_HEADERS = [
+    "DateofEndorsement", "Supplier", "TruckNumber", "LiqourTypes",
+    "TotalQuantity", "Status", "DateArrived", "DateCompleted",
+    "Bifurcation", "PermitNumber", "PassNumber"
+]
 
 
 # ----------------------------
@@ -191,7 +195,7 @@ def setup_conditional_formatting(worksheet):
         # Clear any stray static backgroundColor fills on data rows so conditional formatting always wins
         add_requests.append({
             "repeatCell": {
-                "range": {"sheetId": worksheet.id, "startRowIndex": 1, "startColumnIndex": 0, "endColumnIndex": 9},
+                "range": {"sheetId": worksheet.id, "startRowIndex": 1, "startColumnIndex": 0, "endColumnIndex": len(EXPECTED_HEADERS)},
                 "cell": {"userEnteredFormat": {}},
                 "fields": "userEnteredFormat.backgroundColor"
             }
@@ -284,7 +288,9 @@ def load_existing_data():
                     'truck': clean_truck,
                     'supplier': record.get('Supplier', ''),
                     'date': date_val,
-                    'bifurcation': record.get('Bifurcation', '')
+                    'bifurcation': record.get('Bifurcation', ''),
+                    'permit_number': str(record.get('PermitNumber', '') or '').strip(),
+                    'pass_number': str(record.get('PassNumber', '') or '').strip()
                 }
         except Exception as e:
             print(f"⚠️ Warning: Could not process a row. Row: {record}, Error: {e}")
@@ -550,6 +556,9 @@ try:
     headers = EXPECTED_HEADERS # <-- Use the correct headers
     
     try:
+        # Detect PermitNumber & PassNumber column indices dynamically from Form No. 1 table headers
+        permit_col_idx, pass_col_idx = automation_utils.extract_form1_doc_columns(driver)
+
         # Fast batch DOM extraction: fetches all table cells in 1 JS call instead of 20,000+ slow Selenium IPC calls
         all_rows_data = driver.execute_script(
             "return Array.from(document.querySelectorAll('tbody tr')).map(tr => Array.from(tr.querySelectorAll('td')).map(td => (td.innerText || td.textContent || '').trim())).filter(r => r.length > 0);"
@@ -611,11 +620,20 @@ try:
                     scraped_trucks_session.add(session_key)
                 # --------------------------------------------------
 
+                scraped_permit_no = automation_utils.sanitize_excise_doc_number(
+                    row_data[permit_col_idx] if len(row_data) > permit_col_idx else ""
+                )
+                scraped_pass_no = automation_utils.sanitize_excise_doc_number(
+                    row_data[pass_col_idx] if len(row_data) > pass_col_idx else ""
+                )
+
                 current_supplier_info = { 
                     "Supplier": short_supplier_name, 
                     "TelegramSupplier": telegram_supplier_name,
                     "TruckNumber": t_num_chk, 
-                    "DateofEndorsement": row_data[7] 
+                    "DateofEndorsement": row_data[7],
+                    "PermitNumber": scraped_permit_no,
+                    "PassNumber": scraped_pass_no
                 }
                 liquor_types_for_current_truck = []
             # --- END UPDATE ---
@@ -705,14 +723,16 @@ try:
                     subtotal_quantity = cells_with_content[-1].replace(',', '')
                     all_liquor_types = ", ".join(sorted(list(set(liquor_types_for_current_truck))))
 
-                    # --- UPDATED: Passing TelegramSupplier as 6th element ---
+                    # --- UPDATED: Passing TelegramSupplier (6th), PermitNumber (7th), PassNumber (8th) ---
                     record = [
                         current_supplier_info["DateofEndorsement"],
                         current_supplier_info["Supplier"],
                         current_supplier_info["TruckNumber"],
                         all_liquor_types,
                         subtotal_quantity,
-                        current_supplier_info["TelegramSupplier"]
+                        current_supplier_info["TelegramSupplier"],
+                        current_supplier_info.get("PermitNumber", ""),
+                        current_supplier_info.get("PassNumber", "")
                     ]
                     scraped_data.append(record)
                 
@@ -738,8 +758,8 @@ try:
     merged_records = {}
 
     for record in scraped_data:
-        # record is [date, supplier, truck_number, liquor_types_str, quantity_str, telegram_supplier]
-        date, supplier, truck_number, liquor_types_str, quantity_str, telegram_supplier = record
+        # record is [date, supplier, truck_number, liquor_types_str, quantity_str, telegram_supplier, permit_number, pass_number]
+        date, supplier, truck_number, liquor_types_str, quantity_str, telegram_supplier, permit_number, pass_number = record
         # Normalize truck number to handle spacing/casing inconsistencies
         clean_truck = "".join(truck_number.split()).upper()
         key = (normalize_date_string(date), clean_truck) # Use normalized date and truck for merging key
@@ -758,17 +778,25 @@ try:
                 'TelegramSupplier': telegram_supplier,
                 'TruckNumber': clean_truck, # Use clean truck number for consistency
                 'LiqourTypes': set(t.strip() for t in liquor_types_str.split(',') if t.strip()),
-                'TotalQuantity': 0
+                'TotalQuantity': 0,
+                'PermitNumbers': [],
+                'PassNumbers': []
             }
         
         merged_records[key]['TotalQuantity'] += quantity
         new_liquor_types = set(t.strip() for t in liquor_types_str.split(',') if t.strip())
         merged_records[key]['LiqourTypes'].update(new_liquor_types)
+        if permit_number:
+            merged_records[key]['PermitNumbers'].append(permit_number)
+        if pass_number:
+            merged_records[key]['PassNumbers'].append(pass_number)
     
     processed_data = []
     for data in merged_records.values():
         liquor_types_str = ", ".join(sorted(list(data['LiqourTypes'])))
         bifurcation_str = automation_utils.get_bifurcation_string(data['DateofEndorsement'], data['TruckNumber'], incoming_checkpoint)
+        permit_number_str = automation_utils.merge_doc_numbers(data['PermitNumbers'])
+        pass_number_str = automation_utils.merge_doc_numbers(data['PassNumbers'])
         processed_data.append([
             data['DateofEndorsement'],
             data['Supplier'],
@@ -779,6 +807,8 @@ try:
             "", 
             "",
             bifurcation_str,
+            permit_number_str,
+            pass_number_str,
             data['TelegramSupplier']
         ])
     print(f"✅ Data processed into {len(processed_data)} final merged entries.")
@@ -791,12 +821,13 @@ try:
     updated_permit_messages_to_send = [] # Track diffs for Telegram updates
 
     # Map headers to column indices (1-based)
-    # EXPECTED_HEADERS = ["DateofEndorsement", "Supplier", "TruckNumber", "LiqourTypes", "TotalQuantity", ...]
-    # Date (1), Supplier (2), Truck (3), Liquor (4), Qty (5), Bifurcation (9)
+    # Date (1), Supplier (2), Truck (3), Liquor (4), Qty (5), Status (6), Arrived (7), Completed (8), Bifurcation (9), PermitNumber (10), PassNumber (11)
     TRUCK_COL_IDX = 3
     LIQUOR_COL_IDX = 4
     QTY_COL_IDX = 5
     BIFURCATION_COL_IDX = 9
+    PERMIT_COL_IDX = 10
+    PASS_COL_IDX = 11
 
     print("🔄 Comparing scraped data with existing sheet data...")
     
@@ -819,9 +850,11 @@ try:
         
         scraped_qty = int(r[4])
         scraped_liquor = r[3]
+        scraped_permit = str(r[9] or "").strip()
+        scraped_pass = str(r[10] or "").strip()
         
-        # Slicing the row to remove TelegramSupplier before pushing it to Google sheets.
-        sheet_row_to_insert = r[:9]
+        # Slicing the row to remove TelegramSupplier (index 11) before pushing columns A:K to Google Sheets.
+        sheet_row_to_insert = r[:11]
 
         existing_entry = existing_data.get(key)
         matched_truck = clean_truck
@@ -905,6 +938,17 @@ try:
                     }
                     updated_permit_messages_to_send.append((diff_record, diff_checkpoint, combined_meta))
 
+            # Backfill / merge PermitNumber and PassNumber without triggering duplicate Telegram alerts
+            existing_permit = str(existing_entry.get('permit_number', '') or '').strip()
+            existing_pass = str(existing_entry.get('pass_number', '') or '').strip()
+            merged_permit = automation_utils.merge_doc_numbers(existing_permit, scraped_permit)
+            merged_pass = automation_utils.merge_doc_numbers(existing_pass, scraped_pass)
+
+            if merged_permit and merged_permit != existing_permit:
+                updates_to_push.append(gspread.Cell(existing_entry['row'], PERMIT_COL_IDX, merged_permit))
+            if merged_pass and merged_pass != existing_pass:
+                updates_to_push.append(gspread.Cell(existing_entry['row'], PASS_COL_IDX, merged_pass))
+
             # Clean up the stale typo key from incoming_checkpoint if needed
             if is_typo_correction and matched_truck != clean_truck:
                 for d_k in [date_val, r[0]]:
@@ -913,7 +957,26 @@ try:
         else:
             new_rows.append(r)
             sheet_rows_to_insert.append(sheet_row_to_insert)
-            
+
+    # 0. Ensure Row 1 headers include PermitNumber (Col J) & PassNumber (Col K) before any updates or inserts
+    if updates_to_push or new_rows:
+        try:
+            current_headers = sheet.row_values(1)
+        except gspread.exceptions.APIError:
+            current_headers = []
+
+        if current_headers != headers:
+            if not current_headers:
+                print("Sheet is completely empty, writing new headers.")
+                sheet.append_row(headers, value_input_option="USER_ENTERED")
+            else:
+                print("Headers are missing or outdated, updating Row 1 headers (A1:K1)...")
+                try:
+                    target_range = f"A1:{gspread.utils.rowcol_to_a1(1, len(headers))}"
+                    sheet.update([headers], target_range)
+                except Exception as e:
+                    print(f"Failed to update headers: {e}")
+
     # 1. Perform Updates
     if updates_to_push:
         try:
@@ -927,23 +990,6 @@ try:
     if not new_rows:
         print("✅ No new rows to append.")
     else:
-        try:
-            current_headers = sheet.row_values(1)
-        except gspread.exceptions.APIError:
-            current_headers = []
-
-        if current_headers != headers:
-            print("Headers are missing or incorrect, updating headers on row 1.")
-            try:
-                # Update ONLY the first row (headers) to avoid wiping data
-                target_range = f"A1:{gspread.utils.rowcol_to_a1(1, len(headers))}"
-                sheet.update([headers], target_range)
-            except Exception as e:
-                 print(f"Failed to update headers: {e}")
-        elif not sheet.get_all_values():
-            print("Sheet is completely empty, writing new headers.")
-            sheet.append_row(headers, value_input_option="USER_ENTERED")
-        
         sheet.append_rows(sheet_rows_to_insert, value_input_option="USER_ENTERED")
         print(f"✅ Appended {len(sheet_rows_to_insert)} new rows to Google Sheet.")
 

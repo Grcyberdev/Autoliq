@@ -2,6 +2,7 @@
 import argparse
 import sys
 import os
+import re
 import shutil
 import glob
 from selenium import webdriver
@@ -1238,10 +1239,14 @@ def generate_whatsapp_reports(data_rows, incoming_checkpoint, report_header, com
                          break
                          
         # Determine Supplier Display Name
-        # If the row has index 8 (from a direct scrape), use it.
-        # If it doesn't (from a Cumulative Sheet Export), check the Checkpoint for "_TelegramSupplier"
+        # Row layouts supported:
+        #   - 12 elements (v2 with PermitNumber[9], PassNumber[10], TelegramSupplier[11])
+        #   - 10 elements (legacy with Bifurcation[8], TelegramSupplier[9])
+        #   - 9 elements (oldest legacy with TelegramSupplier[8])
         telegram_supplier = None
-        if len(row) > 9:
+        if len(row) >= 12:
+            telegram_supplier = row[11]
+        elif len(row) > 9:
             telegram_supplier = row[9]
         elif len(row) == 9:
             telegram_supplier = row[8]
@@ -1621,20 +1626,175 @@ def is_plate_typo(plate1, plate2):
         return False
 
 
+def sanitize_excise_doc_number(val):
+    """
+    Cleans a scraped Permit Number or Pass Number string.
+    Rejects empty values, placeholders ('-', 'N/A'), and date strings so
+    a date column can never pollute PermitNumber / PassNumber.
+    """
+    if val is None:
+        return ""
+    s = " ".join(str(val).replace("\r", " ").replace("\n", " ").split()).strip()
+    s = re.sub(r"\s*/\s*", "/", s)
+    if not s or s.upper() in {"-", "--", "N/A", "NA", "NIL", "NONE"}:
+        return ""
+    # Reject pure date strings (e.g. 11-Dec-2026, 11/12/2026, 2026-12-11)
+    if re.fullmatch(r"\d{1,2}[-/][A-Za-z]{3}[-/]\d{2,4}", s):
+        return ""
+    if re.fullmatch(r"\d{1,2}[-/]\d{1,2}[-/]\d{2,4}", s):
+        return ""
+    if re.fullmatch(r"\d{4}[-/]\d{1,2}[-/]\d{1,2}", s):
+        return ""
+    return s
+
+
+def merge_doc_numbers(*sources):
+    """
+    Combines one or more Permit/Pass number strings or iterables into a clean,
+    deduplicated, order-preserving comma-separated string.
+    """
+    seen = set()
+    ordered = []
+
+    def _add_item(raw):
+        cleaned = sanitize_excise_doc_number(raw)
+        if not cleaned:
+            return
+        key = cleaned.upper()
+        if key not in seen:
+            seen.add(key)
+            ordered.append(cleaned)
+
+    for src in sources:
+        if not src:
+            continue
+        if isinstance(src, str):
+            for part in re.split(r"[,;\n]+", src):
+                _add_item(part)
+        else:
+            for item in src:
+                if isinstance(item, str):
+                    for part in re.split(r"[,;\n]+", item):
+                        _add_item(part)
+                else:
+                    _add_item(item)
+
+    return ", ".join(ordered)
+
+
+def detect_form1_doc_columns(header_rows, default_permit_idx=4, default_pass_idx=2):
+    """
+    Inspects expanded Form No. 1 header rows (list of lists of column labels)
+    to locate the exact 0-based indices for Permit Number and Pass Number.
+    Strictly ignores date columns (e.g. 'Pass Date', 'Permit Date') and
+    numeric index rows (['1', '2', '3', ...]).
+    Falls back safely to verified defaults (permit=4, pass=2) if headers are unavailable.
+    """
+    permit_idx = None
+    pass_idx = None
+    matched_labels = {}
+
+    for row in (header_rows or []):
+        if not row:
+            continue
+        # Skip Form No. 1 column number row ["1", "2", "3", ...]
+        non_empty = [str(c).strip() for c in row if str(c).strip()]
+        if non_empty and all(c.isdigit() for c in non_empty):
+            continue
+
+        for idx, raw_cell in enumerate(row):
+            label = " ".join(str(raw_cell or "").lower().split())
+            if not label:
+                continue
+            # Never match date columns or supplier/vehicle/product columns
+            if "date" in label or "valid" in label or "qty" in label or "quantity" in label:
+                continue
+
+            if permit_idx is None and "permit" in label:
+                permit_idx = idx
+                matched_labels["permit"] = str(raw_cell).strip()
+            elif pass_idx is None and "pass" in label and "permit" not in label:
+                pass_idx = idx
+                matched_labels["pass"] = str(raw_cell).strip()
+
+    if permit_idx is None:
+        permit_idx = default_permit_idx
+        matched_labels["permit"] = f"default_col_{default_permit_idx}"
+    if pass_idx is None:
+        pass_idx = default_pass_idx
+        matched_labels["pass"] = f"default_col_{default_pass_idx}"
+
+    # Safety guard: ensure permit and pass never resolve to the same column
+    if permit_idx == pass_idx:
+        permit_idx, pass_idx = default_permit_idx, default_pass_idx
+
+    return permit_idx, pass_idx, matched_labels
+
+
+def extract_form1_doc_columns(driver, default_permit_idx=4, default_pass_idx=2):
+    """
+    Reads the Form No. 1 table headers directly from the live DOM (expanding colSpan/rowSpan)
+    and returns (permit_col_idx, pass_col_idx).
+    """
+    try:
+        js = """
+        const rows = Array.from(document.querySelectorAll('thead tr'));
+        if (!rows.length) {
+            const firstTbodyTr = document.querySelector('tbody tr');
+            if (firstTbodyTr && firstTbodyTr.querySelectorAll('th').length > 0) {
+                rows.push(firstTbodyTr);
+            }
+        }
+        const grid = [];
+        rows.forEach((tr, rIdx) => {
+            if (!grid[rIdx]) grid[rIdx] = [];
+            let cIdx = 0;
+            Array.from(tr.querySelectorAll('th, td')).forEach(cell => {
+                while (grid[rIdx][cIdx] !== undefined) cIdx++;
+                const txt = (cell.innerText || cell.textContent || '').trim();
+                const cs = parseInt(cell.colSpan || 1, 10) || 1;
+                const rs = parseInt(cell.rowSpan || 1, 10) || 1;
+                for (let dr = 0; dr < rs; dr++) {
+                    if (!grid[rIdx + dr]) grid[rIdx + dr] = [];
+                    for (let dc = 0; dc < cs; dc++) {
+                        grid[rIdx + dr][cIdx + dc] = txt;
+                    }
+                }
+                cIdx += cs;
+            });
+        });
+        return grid;
+        """
+        header_grid = driver.execute_script(js) or []
+        permit_idx, pass_idx, labels = detect_form1_doc_columns(
+            header_grid,
+            default_permit_idx=default_permit_idx,
+            default_pass_idx=default_pass_idx
+        )
+        print(f"📋 Form No. 1 columns -> PermitNumber: col {permit_idx} ({labels.get('permit')}), PassNumber: col {pass_idx} ({labels.get('pass')})")
+        return permit_idx, pass_idx
+    except Exception as e:
+        print(f"⚠️ Form No. 1 header detection fallback ({e}) -> PermitNumber: col {default_permit_idx}, PassNumber: col {default_pass_idx}")
+        return default_permit_idx, default_pass_idx
+
+
 def sort_endorsements_sheet(sheet):
     """
     Sorts Truck Endorsements or Country Spirit Endorsements worksheet:
     1. Status (Col 6) DESCENDING (Z-A): Unloading -> Not Opened -> Not Arrived -> Completed
     2. DateArrived (Col 7) DESCENDING (Z-A): Newest arrivals first, incident notes above empty cells
     3. DateofEndorsement (Col 1) DESCENDING (Z-A): Newest endorsed trucks first
-    Preserves header row (Row 1).
+    Preserves header row (Row 1) and spans all populated columns (e.g. A2:K<rows>).
     """
     try:
+        import gspread
         all_vals = sheet.get_all_values()
         num_rows = len(all_vals)
         if num_rows <= 2:
             return
-        range_str = f"A2:I{num_rows}"
+        max_cols = max(9, max((len(r) for r in all_vals), default=9))
+        end_col_letter = gspread.utils.rowcol_to_a1(1, max_cols).rstrip("0123456789")
+        range_str = f"A2:{end_col_letter}{num_rows}"
         print(f"📊 Auto-sorting sheet '{sheet.title}' over range {range_str} (Status Z-A, DateArrived Z-A)...")
         sheet.sort((6, 'des'), (7, 'des'), (1, 'des'), range=range_str)
         print(f"✅ Successfully auto-sorted '{sheet.title}'.")

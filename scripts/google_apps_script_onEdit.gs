@@ -45,7 +45,8 @@ function onEdit(e) {
   
   var dateArrivedCell = sheet.getRange(row, 7);    // Column G: DateArrived
   var dateCompletedCell = sheet.getRange(row, 8);  // Column H: DateCompleted
-  var wholeRowRange = sheet.getRange(row, 1, 1, 9);
+  var totalCols = Math.max(9, sheet.getLastColumn());
+  var wholeRowRange = sheet.getRange(row, 1, 1, totalCols);
   
   var statusLower = newStatus.toLowerCase();
   
@@ -82,8 +83,9 @@ function autoSortEndorsementsSheet(sheet) {
   var lastRow = sheet.getLastRow();
   if (lastRow <= 2) return;
   
-  // Sort Range A2:I<lastRow>
-  var sortRange = sheet.getRange(2, 1, lastRow - 1, 9);
+  // Sort Range A2:<lastCol><lastRow> so PermitNumber (J) & PassNumber (K) move with each truck row
+  var totalCols = Math.max(9, sheet.getLastColumn());
+  var sortRange = sheet.getRange(2, 1, lastRow - 1, totalCols);
   sortRange.sort([
     { column: 6, ascending: false }, // Status Z-A: Unloading -> Not Opened -> Not Arrived -> Completed
     { column: 7, ascending: false }, // DateArrived Z-A: Newest arrivals first, incident notes on top
