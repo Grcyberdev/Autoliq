@@ -9250,6 +9250,58 @@
             },
             "_TelegramSupplier": "Pernod Ricard India Private Limited"
         },
+        "AS15AC3202": {
+            "BACARDI RESERVA OCHO RON DORADO SELECTO 8": {
+                "750ml": 1
+            },
+            "Bacardi Limon Rum": {
+                "180ml": 25,
+                "375ml": 20,
+                "750ml": 5
+            },
+            "Bacardi Mango Chilli Rum": {
+                "180ml": 10,
+                "375ml": 5,
+                "750ml": 5
+            },
+            "Bacardi White Rum": {
+                "180ml": 6,
+                "375ml": 4,
+                "750ml": 5
+            },
+            "Black By Bacardi Rum": {
+                "180ml": 35,
+                "375ml": 20,
+                "750ml": 10
+            },
+            "Breezer Blackberry": {
+                "Stubby": 15
+            },
+            "Breezer Blueberry": {
+                "Stubby": 5
+            },
+            "Breezer Bold Guava Chilli": {
+                "Stubby": 5
+            },
+            "Breezer Cranberry": {
+                "Stubby": 30
+            },
+            "Breezer Jamaican": {
+                "Stubby": 35
+            },
+            "Breezer Watermelon": {
+                "Stubby": 5
+            },
+            "Dewar's White Label": {
+                "180ml": 1,
+                "375ml": 1,
+                "750ml": 20
+            },
+            "Patron Silver Tequila": {
+                "750ml": 1
+            },
+            "_TelegramSupplier": "Bacardi India Pvt. Ltd."
+        },
         "AS17C2024": {
             "Calenter Premium": {
                 "180ml": 25,
