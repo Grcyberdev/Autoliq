@@ -215,6 +215,7 @@ LIQUOR_NAME_MAPPING = {
     "BREEZER BOLD ULTRA PREMIUM GRAPEFRUIT YUZU": "Breezer Bold Grapefruit Yuzu",
     "BREEZER BOLD ULTRA PREMIUM GUAVA CHILLI": "Breezer Bold Guava Chilli",
     "BREEZER BOLD ULTRA PREMIUM LIME & LAGER": "Breezer Bold Lime & Lager",
+    "BACARDI RESERVA OCHO RON DORADO SELECTO 8": "Bacardi Reserva Ocho Rum",
 
     
 
