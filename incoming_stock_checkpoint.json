@@ -9273,9 +9273,6 @@
             "_TelegramSupplier": "Pernod Ricard India Private Limited"
         },
         "AS15AC3202": {
-            "BACARDI RESERVA OCHO RON DORADO SELECTO 8": {
-                "750ml": 1
-            },
             "Bacardi Limon Rum": {
                 "180ml": 25,
                 "375ml": 20,
@@ -9285,6 +9282,9 @@
                 "180ml": 10,
                 "375ml": 5,
                 "750ml": 5
+            },
+            "Bacardi Reserva Ocho Rum": {
+                "750ml": 1
             },
             "Bacardi White Rum": {
                 "180ml": 6,
