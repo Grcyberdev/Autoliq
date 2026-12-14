@@ -12578,6 +12578,36 @@
         }
     },
     "14-Dec-2026": {
+        "AS01QC3237": {
+            "After Dark": {
+                "180ml": 115,
+                "375ml": 40,
+                "750ml": 15
+            },
+            "Magic Moments": {
+                "180ml": 40,
+                "375ml": 5,
+                "750ml": 5
+            },
+            "Magic Moments Aam Panna Vodka": {
+                "180ml": 30,
+                "375ml": 20,
+                "750ml": 5
+            },
+            "Magic Moments Lemon": {
+                "180ml": 15,
+                "375ml": 5,
+                "750ml": 5
+            },
+            "_TelegramSupplier": "Radico Khaitan Limited Tie Up With Pragati Liquor Industries"
+        },
+        "AS01UC3713": {
+            "McDowell's Rum": {
+                "180ml": 700,
+                "750ml": 200
+            },
+            "_TelegramSupplier": "United Spirit Limited Tieup Holder Of BBBPL"
+        },
         "AS03BC8122": {
             "Masti Special": {
                 "CA": 700
