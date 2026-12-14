@@ -12622,6 +12622,21 @@
             },
             "_TelegramSupplier": "Pragati Liquor Industries (A Unit Of J D Ventures Pvt. Ltd.)"
         },
+        "AS25FC2026": {
+            "Jameson": {
+                "750ml": 25,
+                "Quarter": 25
+            },
+            "Royal Salute 21 Yrs": {
+                "Full": 3
+            },
+            "Xclamation Rum": {
+                "180ml": 60,
+                "375ml": 20,
+                "750ml": 20
+            },
+            "_TelegramSupplier": "Pernod Ricard India Private Limited"
+        },
         "ML10B9375": {
             "ALPHA STAR PREMIUM TRIPLE GRAIN BLENDED WHISKY": {
                 "180ml": 80,
