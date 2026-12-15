@@ -181,6 +181,7 @@ LIQUOR_NAME_MAPPING = {
     "THE GLENGARRY BLENDED SCOTCH WHISKY": "Glengarry Whiskey",
     "FIREBALL CINNAMON FLAVOURED WHISKY": "Fireball Cinnamon Whiskey",
     "PAUL JOHN INDIAN SINGLE MALT WHISKY NIRVANA UNPEATED": "Paul John Nirvana Single Malt",
+    "ALPHA STAR PREMIUM TRIPLE GRAIN BLENDED WHISKY": "Alpha Star Whiskey",
     
     
     
