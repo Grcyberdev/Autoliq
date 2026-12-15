@@ -13540,12 +13540,108 @@
         }
     },
     "15-Dec-2026": {
+        "AS01HC7402": {
+            "Jim Beam": {
+                "180ml": 1,
+                "750ml": 4
+            },
+            "Oaksmith Gold": {
+                "180ml": 10,
+                "375ml": 10,
+                "750ml": 15
+            },
+            "Oaksmith International": {
+                "180ml": 30,
+                "375ml": 150
+            },
+            "Teachers Highland Cream": {
+                "750ml": 10
+            },
+            "_TelegramSupplier": "Beam Global Spirits & Wine ( India ) Private Limited Wholesale Warehouse"
+        },
         "AS01LC4235": {
             "Officer's Choice pet": {
                 "180ml": 425,
                 "375ml": 75
             },
             "_TelegramSupplier": "Allied Blenders And Distillers Limited Tieup With Saaran Industries"
+        },
+        "AS01NC7524": {
+            "Blender's Pride Exclusive": {
+                "180ml": 45,
+                "375ml": 35,
+                "750ml": 20
+            },
+            "Blender's Pride Reserve": {
+                "375ml": 15,
+                "750ml": 10
+            },
+            "Royal Stag": {
+                "180ml": 200,
+                "375ml": 50,
+                "750ml": 90
+            },
+            "Royal Stag Barrel": {
+                "180ml": 25,
+                "375ml": 15,
+                "750ml": 10
+            },
+            "Royal Stag Double Dark": {
+                "180ml": 20,
+                "375ml": 5,
+                "750ml": 10
+            },
+            "_TelegramSupplier": "Pernod Ricard India Pvt. Ltd. Tie Up With Aroma India Pvt. Ltd."
+        },
+        "AS01PC0732": {
+            "Black & White": {
+                "180ml": 15,
+                "375ml": 15,
+                "750ml": 20
+            },
+            "Black Dog Triple Gold": {
+                "180ml": 2,
+                "375ml": 2,
+                "750ml": 2
+            },
+            "JW Black Label": {
+                "750ml": 15,
+                "Quarter": 5
+            },
+            "JW Blonde": {
+                "Full": 5,
+                "Quarter": 5
+            },
+            "JW Gold Label": {
+                "Full": 2
+            },
+            "JW Red Label": {
+                "750ml": 30,
+                "Quarter": 5
+            },
+            "Singleton 12 Yrs": {
+                "Full": 4
+            },
+            "Smirnoff": {
+                "180ml": 5,
+                "750ml": 10
+            },
+            "Smirnoff Minty Jamun Vodka": {
+                "180ml": 15
+            },
+            "Smirnoff Mirchi Mango": {
+                "180ml": 11,
+                "750ml": 4
+            },
+            "Tanqueray Gin": {
+                "750ml": 3
+            },
+            "Vat 69": {
+                "180ml": 1,
+                "375ml": 1,
+                "750ml": 3
+            },
+            "_TelegramSupplier": "United Spirits Limited"
         },
         "AS01PC0733": {
             "After Dark": {
