@@ -13573,6 +13573,25 @@
             },
             "_TelegramSupplier": "Radico Khaitan Limited Tie Up With Pragati Liquor Industries"
         },
+        "AS01RC7793": {
+            "Director's Special Black": {
+                "750ml": 10
+            },
+            "McDowell's Rum": {
+                "180ml": 400
+            },
+            "Royal Challenge": {
+                "180ml": 75,
+                "375ml": 25,
+                "750ml": 15
+            },
+            "Signature": {
+                "180ml": 5,
+                "375ml": 10,
+                "750ml": 10
+            },
+            "_TelegramSupplier": "United Spirit Limited Tieup Holder Of BBBPL"
+        },
         "AS03BC8344": {
             "Masti": {
                 "CA": 600
@@ -13642,7 +13661,7 @@
             "_TelegramSupplier": "Anjali Alco Brew LLP Tieup With Himalayan Distillery"
         },
         "UP21CN5358": {
-            "HEINEKEN SILVER PREMIUM MALT LAGER BEER": {
+            "Heineken Silver": {
                 "Bottle": 200,
                 "Can": 75,
                 "Pint": 25
