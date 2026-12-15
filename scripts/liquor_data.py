@@ -270,6 +270,8 @@ LIQUOR_NAME_MAPPING = {
     "OLD MONK THE ORIGINAL PLATINUM STRONG BEER": "Old Monk Beer",
     "UB BULLET 10000 MEGA STRONG BEER": "Bullet 10000 Beer",
     "TUBORG STRONG SUPREME PREMIUM BEER": "Tuborg Strong Supreme",
+    "HEINEKEN SILVER PREMIUM MALT LAGER BEER": "Heineken Silver",
+
 
 
     # --- Newly Mapped Items (Exact Match Fixes) ---
