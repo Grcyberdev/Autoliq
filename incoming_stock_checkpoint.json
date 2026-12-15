@@ -13547,6 +13547,32 @@
             },
             "_TelegramSupplier": "Allied Blenders And Distillers Limited Tieup With Saaran Industries"
         },
+        "AS01PC0733": {
+            "After Dark": {
+                "180ml": 125,
+                "375ml": 15,
+                "750ml": 10
+            },
+            "Magic Moments": {
+                "180ml": 60,
+                "375ml": 10
+            },
+            "Magic Moments Aam Panna Vodka": {
+                "180ml": 5,
+                "375ml": 5,
+                "750ml": 5
+            },
+            "Magic Moments Green Apple": {
+                "180ml": 30,
+                "375ml": 5,
+                "750ml": 5
+            },
+            "Magic Moments Lemon": {
+                "180ml": 20,
+                "375ml": 5
+            },
+            "_TelegramSupplier": "Radico Khaitan Limited Tie Up With Pragati Liquor Industries"
+        },
         "AS03BC8344": {
             "Masti": {
                 "CA": 600
@@ -13590,6 +13616,30 @@
                 "750ml": 60
             },
             "_TelegramSupplier": "Ads Spirits Pvt. Ltd. Tie-Up Holder Of Pragati Liquor Industries"
+        },
+        "NL01AE3392": {
+            "Golden Oak": {
+                "180ml": 5,
+                "375ml": 5
+            },
+            "Old Monk Coffee": {
+                "180ml": 25,
+                "375ml": 20,
+                "750ml": 5
+            },
+            "Old Monk Gold Reserve": {
+                "375ml": 5,
+                "750ml": 5
+            },
+            "Old Monk Supreme": {
+                "750ml": 5
+            },
+            "Old Monk Vatted": {
+                "180ml": 400,
+                "375ml": 200,
+                "750ml": 125
+            },
+            "_TelegramSupplier": "Anjali Alco Brew LLP Tieup With Himalayan Distillery"
         },
         "UP21CN5358": {
             "HEINEKEN SILVER PREMIUM MALT LAGER BEER": {
