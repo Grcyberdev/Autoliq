@@ -13540,6 +13540,13 @@
         }
     },
     "15-Dec-2026": {
+        "AS01LC4235": {
+            "Officer's Choice pet": {
+                "180ml": 425,
+                "375ml": 75
+            },
+            "_TelegramSupplier": "Allied Blenders And Distillers Limited Tieup With Saaran Industries"
+        },
         "AS03BC8344": {
             "Masti": {
                 "CA": 600
@@ -13548,6 +13555,41 @@
                 "CA": 100
             },
             "_TelegramSupplier": "Pragati Liquor Industries (A Unit Of J D Ventures Pvt. Ltd.)"
+        },
+        "AS25BC9705": {
+            "Iconiq Hippy": {
+                "180ml": 225
+            },
+            "Iconiq Vodka": {
+                "375ml": 45,
+                "750ml": 30
+            },
+            "Officer's Choice": {
+                "750ml": 115
+            },
+            "Officer's Choice Blue": {
+                "180ml": 10,
+                "375ml": 5,
+                "750ml": 5
+            },
+            "Sterling Reserve B7 Blended": {
+                "180ml": 20,
+                "375ml": 20,
+                "750ml": 10
+            },
+            "The Indian Edit Whiskey": {
+                "180ml": 5,
+                "750ml": 10
+            },
+            "_TelegramSupplier": "Allied Blenders And Distillers Limited Tieup With Saaran Industries"
+        },
+        "AS25EC2957": {
+            "Calenter Premium": {
+                "180ml": 75,
+                "375ml": 15,
+                "750ml": 60
+            },
+            "_TelegramSupplier": "Ads Spirits Pvt. Ltd. Tie-Up Holder Of Pragati Liquor Industries"
         },
         "UP21CN5358": {
             "HEINEKEN SILVER PREMIUM MALT LAGER BEER": {
