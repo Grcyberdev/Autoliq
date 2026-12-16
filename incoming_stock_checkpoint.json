@@ -14612,6 +14612,23 @@
             },
             "_TelegramSupplier": "Allied Blenders And Distillers Limited Tieup With Saaran Industries"
         },
+        "AS01NC9756": {
+            "Alpha Star Whiskey": {
+                "180ml": 75,
+                "375ml": 25
+            },
+            "McDowell's Double Oak Barrel": {
+                "180ml": 50,
+                "375ml": 30,
+                "750ml": 20
+            },
+            "McDowell's No 1 Old": {
+                "180ml": 150,
+                "375ml": 150,
+                "750ml": 50
+            },
+            "_TelegramSupplier": "United Spirits Ltd. Tie Up Holder Of Spey Bottlers Pvt. Ltd."
+        },
         "AS02CC9561": {
             "Iconiq Hippy": {
                 "180ml": 250
