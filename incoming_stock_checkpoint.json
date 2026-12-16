@@ -14643,6 +14643,14 @@
             },
             "_TelegramSupplier": "Associated Alcohol And Beverages Company"
         },
+        "AS12CC9322": {
+            "Old Monk Vatted": {
+                "180ml": 500,
+                "375ml": 200,
+                "750ml": 100
+            },
+            "_TelegramSupplier": "Anjali Alco Brew LLP Tieup With Himalayan Distillery"
+        },
         "BR01GE1895": {
             "Tuborg Strong Supreme": {
                 "Bottle": 500,
