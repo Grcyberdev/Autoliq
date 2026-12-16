@@ -14643,6 +14643,13 @@
             },
             "_TelegramSupplier": "Associated Alcohol And Beverages Company"
         },
+        "BR01GE1895": {
+            "Tuborg Strong Supreme": {
+                "Bottle": 500,
+                "Can": 700
+            },
+            "_TelegramSupplier": "Carlsberg India Ltd. Tie Up With Brahmaputra Breweries Llp"
+        },
         "ML05X4921": {
             "McDowell's Rum": {
                 "180ml": 700,
