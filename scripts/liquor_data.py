@@ -780,6 +780,7 @@ SUPPLIER_NAME_MAPPING = {
     "SPIRITS AND MALTS INDIA PRIVATE LIMITED": "Spirits and Malts",
     "ANJALI ALCO BREW LLP": "Anjali Alco Brew LLP",
     "BREWIZ VENTURES PRIVATE LIMITED": "Brewiz Ventures",
+    "UNITED BREWERIES LIMITED, TALOJA": "United Breweries Taloja",
 }
 
 unmapped_suppliers = set()
