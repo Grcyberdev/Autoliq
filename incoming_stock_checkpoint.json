@@ -14607,6 +14607,21 @@
                 "CA": 700
             },
             "_TelegramSupplier": "Pragati Liquor Industries (A Unit Of J D Ventures Pvt. Ltd.)"
+        },
+        "AS03BC9029": {
+            "Lords Whiskey": {
+                "180ml": 100,
+                "375ml": 150,
+                "750ml": 100
+            },
+            "_TelegramSupplier": "Associated Alcohol And Beverages Company"
+        },
+        "ML05X4921": {
+            "McDowell's Rum": {
+                "180ml": 700,
+                "375ml": 200
+            },
+            "_TelegramSupplier": "United Spirit Limited Tieup Holder Of BBBPL"
         }
     },
     "16-Feb-2026": {
