@@ -16104,11 +16104,27 @@
             "_TelegramSupplier": "Tilaknagar Industries Ltd. Tie Up With NEDPL"
         },
         "AS01UC4973": {
+            "Black & White": {
+                "375ml": 5,
+                "750ml": 5
+            },
+            "Black Dog Triple Gold": {
+                "180ml": 2,
+                "375ml": 1,
+                "750ml": 2
+            },
             "JW Red Label": {
                 "750ml": 30
             },
             "Singleton 12 Yrs": {
                 "Full": 5
+            },
+            "Smirnoff": {
+                "180ml": 5
+            },
+            "Smirnoff Minty Jamun Vodka": {
+                "180ml": 15,
+                "750ml": 5
             },
             "_TelegramSupplier": "United Spirits Limited"
         },
