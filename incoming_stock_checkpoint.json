@@ -16091,6 +16091,27 @@
             },
             "_TelegramSupplier": "Pernod Ricard India Pvt. Ltd. Tie Up With Aroma India Pvt. Ltd."
         },
+        "AS01PC8521": {
+            "Imperial Black": {
+                "180ml": 200,
+                "375ml": 50
+            },
+            "Imperial Blue": {
+                "180ml": 200,
+                "375ml": 50,
+                "750ml": 50
+            },
+            "_TelegramSupplier": "Tilaknagar Industries Ltd. Tie Up With NEDPL"
+        },
+        "AS01UC4973": {
+            "JW Red Label": {
+                "750ml": 30
+            },
+            "Singleton 12 Yrs": {
+                "Full": 5
+            },
+            "_TelegramSupplier": "United Spirits Limited"
+        },
         "AS01UC8440": {
             "AC Black Luxury": {
                 "180ml": 650,
