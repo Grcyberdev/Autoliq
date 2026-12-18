@@ -17433,6 +17433,29 @@
             },
             "_TelegramSupplier": "Pernod Ricard India Pvt. Ltd. Tie Up With Aroma India Pvt. Ltd."
         },
+        "AS01NC7526": {
+            "Blender's Pride Exclusive": {
+                "180ml": 15,
+                "375ml": 15,
+                "750ml": 25
+            },
+            "Blender's Pride Reserve": {
+                "180ml": 25,
+                "375ml": 25,
+                "750ml": 20
+            },
+            "Royal Stag": {
+                "180ml": 150,
+                "375ml": 125,
+                "750ml": 75
+            },
+            "Royal Stag Barrel": {
+                "180ml": 40,
+                "375ml": 15,
+                "750ml": 20
+            },
+            "_TelegramSupplier": "Pernod Ricard India Pvt. Ltd. Tie Up With Aroma India Pvt. Ltd."
+        },
         "AS01TC2021": {
             "KD 50 Rum": {
                 "750ml": 30
