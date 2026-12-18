@@ -17419,6 +17419,33 @@
             },
             "_TelegramSupplier": "Anheuser Busch Inbev India Limited"
         },
+        "AS01GC1172": {
+            "Absolut": {
+                "750ml": 25,
+                "Quarter": 15
+            },
+            "Ballantines": {
+                "375ml": 50,
+                "Quarter": 25
+            },
+            "Chivas Regal 12 Yrs": {
+                "750ml": 25,
+                "Quarter": 5
+            },
+            "Chivas Regal 18 Yrs": {
+                "Full": 3
+            },
+            "Glenlivet 12 Yrs": {
+                "Full": 10
+            },
+            "Jameson Black Barrel": {
+                "Full": 5
+            },
+            "THE GLENLIVET SINGLE MALT SCOTCH WHISKY AGED 15 YEARS": {
+                "Full": 2
+            },
+            "_TelegramSupplier": "Pernod Ricard India Private Limited"
+        },
         "AS01MC2205": {
             "Old Monk Amber": {
                 "750ml": 5
