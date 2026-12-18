@@ -17401,6 +17401,39 @@
             }
         }
     },
+    "18-Dec-2026": {
+        "AS01MC2205": {
+            "Old Monk Amber": {
+                "750ml": 5
+            },
+            "Old Monk Coffee": {
+                "180ml": 10,
+                "375ml": 10
+            },
+            "Old Monk Gold Reserve": {
+                "180ml": 5,
+                "375ml": 5
+            },
+            "Old Monk Vatted": {
+                "180ml": 525,
+                "375ml": 200,
+                "750ml": 40
+            },
+            "_TelegramSupplier": "Anjali Alco Brew LLP Tieup With Himalayan Distillery"
+        },
+        "AS01MC3480": {
+            "Oaken Glow": {
+                "180ml": 100,
+                "375ml": 25
+            },
+            "Royal Stag": {
+                "180ml": 300,
+                "375ml": 75,
+                "750ml": 50
+            },
+            "_TelegramSupplier": "Pernod Ricard India Pvt. Ltd. Tie Up With Aroma India Pvt. Ltd."
+        }
+    },
     "18-Feb-2026": {
         "AS01JC1967": {
             "IB": {
