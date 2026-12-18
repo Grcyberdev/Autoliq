@@ -17433,6 +17433,20 @@
             },
             "_TelegramSupplier": "Pernod Ricard India Pvt. Ltd. Tie Up With Aroma India Pvt. Ltd."
         },
+        "AS01TC2021": {
+            "KD 50 Rum": {
+                "750ml": 30
+            },
+            "KD 50 Whiskey": {
+                "375ml": 145,
+                "750ml": 150
+            },
+            "KD 50 White Whiskey": {
+                "180ml": 50,
+                "375ml": 25
+            },
+            "_TelegramSupplier": "Saaran Industries"
+        },
         "AS24AC3190": {
             "Iconiq Hippy": {
                 "180ml": 100
@@ -17489,6 +17503,12 @@
                 "750ml": 20
             },
             "_TelegramSupplier": "United Spirit Limited Tieup Holder Of BBBPL"
+        },
+        "WB03C5592": {
+            "Kingfisher Original Strong": {
+                "Can": 1400
+            },
+            "_TelegramSupplier": "United Breweries Ltd. Tie Up With Sunit Breweries Pvt. Ltd."
         }
     },
     "18-Feb-2026": {
