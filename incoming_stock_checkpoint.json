@@ -17402,6 +17402,23 @@
         }
     },
     "18-Dec-2026": {
+        "AS01EC6089": {
+            "Budweiser": {
+                "Bottle": 75,
+                "Can": 200
+            },
+            "Budweiser Magnum": {
+                "Bottle": 100,
+                "Can": 185
+            },
+            "Corona": {
+                "Can": 20
+            },
+            "Hoegaarden Witbier": {
+                "Can": 20
+            },
+            "_TelegramSupplier": "Anheuser Busch Inbev India Limited"
+        },
         "AS01MC2205": {
             "Old Monk Amber": {
                 "750ml": 5
