@@ -18513,6 +18513,24 @@
             },
             "_TelegramSupplier": "Tilaknagar Industries Ltd. Tie Up With NEDPL"
         },
+        "AS01JC3496": {
+            "Alpha Star Whiskey": {
+                "180ml": 125,
+                "375ml": 50,
+                "750ml": 25
+            },
+            "McDowell's Double Oak Barrel": {
+                "180ml": 25
+            },
+            "McDowell's No 1 Old": {
+                "180ml": 60,
+                "750ml": 15
+            },
+            "McDowell's Rum": {
+                "180ml": 250
+            },
+            "_TelegramSupplier": "United Spirits Ltd. Tie Up Holder Of Spey Bottlers Pvt. Ltd."
+        },
         "AS01UC9907": {
             "8 PM Premium Black": {
                 "180ml": 15,
