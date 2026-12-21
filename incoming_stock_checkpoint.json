@@ -20502,6 +20502,19 @@
         }
     },
     "21-Dec-2026": {
+        "AS01CC5365": {
+            "Iconiq Hippy": {
+                "180ml": 200
+            },
+            "Officer's Choice": {
+                "750ml": 50
+            },
+            "Officer's Choice pet": {
+                "180ml": 225,
+                "375ml": 25
+            },
+            "_TelegramSupplier": "Allied Blenders And Distillers Limited Tieup With Saaran Industries"
+        },
         "AS01DD7792": {
             "100 Pipers": {
                 "180ml": 5,
@@ -20640,8 +20653,23 @@
             "Camino Tequila": {
                 "750ml": 3
             },
+            "DEWAR`S BLENDED SCOTCH WHISKY AGED 15 YEARS": {
+                "750ml": 1
+            },
+            "DEWAR`S BLENDED SCOTCH WHISKY AGED 18 YEARS": {
+                "Full": 1
+            },
+            "Dewar's 12 Yrs": {
+                "750ml": 1
+            },
             "Grey Goose": {
                 "Full": 3
+            },
+            "Patron Silver Tequila": {
+                "750ml": 1
+            },
+            "TEQUILA PATRON REPOSADO": {
+                "750ml": 1
             },
             "William Lawson": {
                 "180ml": 2,
