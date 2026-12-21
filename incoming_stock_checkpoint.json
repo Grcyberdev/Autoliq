@@ -20575,6 +20575,15 @@
             },
             "_TelegramSupplier": "United Spirit Limited Tieup Holder Of BBBPL"
         },
+        "AS01NC1686": {
+            "Imperial Black": {
+                "180ml": 200
+            },
+            "Imperial Blue": {
+                "180ml": 350
+            },
+            "_TelegramSupplier": "Tilaknagar Industries Ltd. Tie Up With NEDPL"
+        },
         "AS01SC2794": {
             "J & B": {
                 "750ml": 100
@@ -20583,6 +20592,18 @@
                 "375ml": 15
             },
             "_TelegramSupplier": "United Spirits Limited"
+        },
+        "AS01SC2938": {
+            "Oaksmith International": {
+                "180ml": 300
+            },
+            "_TelegramSupplier": "Beam Global Spirits & Wine ( India ) Private Limited Wholesale Warehouse"
+        },
+        "AS01TC0557": {
+            "Oaksmith International": {
+                "180ml": 200
+            },
+            "_TelegramSupplier": "Beam Global Spirits & Wine ( India ) Private Limited Wholesale Warehouse"
         },
         "AS01UC3517": {
             "Goldflow Strong": {
