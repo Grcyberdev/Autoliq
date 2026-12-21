@@ -20540,6 +20540,13 @@
             },
             "_TelegramSupplier": "Pernod Ricard India Pvt. Ltd. Tie Up With Aroma India Pvt. Ltd."
         },
+        "AS01NC0871": {
+            "McDowell's Rum": {
+                "180ml": 600,
+                "750ml": 300
+            },
+            "_TelegramSupplier": "United Spirit Limited Tieup Holder Of BBBPL"
+        },
         "AS01SC2794": {
             "J & B": {
                 "750ml": 100
@@ -20564,6 +20571,13 @@
                 "375ml": 100
             },
             "_TelegramSupplier": "Pernod Ricard India Pvt. Ltd. Tie Up With Aroma India Pvt. Ltd."
+        },
+        "RJ14GG5400": {
+            "Tuborg Strong Supreme": {
+                "Bottle": 600,
+                "Can": 600
+            },
+            "_TelegramSupplier": "Carlsberg India Ltd. Tie Up With Brahmaputra Breweries Llp"
         }
     },
     "21-Jan-2026": {
