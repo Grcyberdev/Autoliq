@@ -20502,6 +20502,44 @@
         }
     },
     "21-Dec-2026": {
+        "AS01DD7792": {
+            "100 Pipers": {
+                "180ml": 5,
+                "375ml": 5,
+                "750ml": 5
+            },
+            "Blender's Pride Exclusive": {
+                "180ml": 50,
+                "375ml": 50,
+                "750ml": 50
+            },
+            "Blender's Pride Four Elements": {
+                "375ml": 5,
+                "750ml": 5
+            },
+            "Blender's Pride Reserve": {
+                "375ml": 20,
+                "750ml": 20
+            },
+            "Oaken Glow": {
+                "180ml": 25,
+                "375ml": 20,
+                "750ml": 20
+            },
+            "Royal Stag": {
+                "375ml": 125
+            },
+            "Royal Stag Barrel": {
+                "180ml": 25,
+                "375ml": 50,
+                "750ml": 50
+            },
+            "Royal Stag Double Dark": {
+                "375ml": 10,
+                "750ml": 10
+            },
+            "_TelegramSupplier": "Pernod Ricard India Pvt. Ltd. Tie Up With Aroma India Pvt. Ltd."
+        },
         "AS01SC2794": {
             "J & B": {
                 "750ml": 100
