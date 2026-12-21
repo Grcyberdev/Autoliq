@@ -20565,12 +20565,108 @@
             },
             "_TelegramSupplier": "Pragati Liquor Industries (A Unit Of J D Ventures Pvt. Ltd.)"
         },
+        "AS25BC9705": {
+            "Iconiq Hippy": {
+                "180ml": 260
+            },
+            "Iconiq Vodka": {
+                "375ml": 20,
+                "750ml": 20
+            },
+            "Officer's Choice Blue": {
+                "180ml": 10,
+                "375ml": 5,
+                "750ml": 5
+            },
+            "Officer's Choice pet": {
+                "180ml": 140
+            },
+            "Sterling Reserve B7 Blended": {
+                "180ml": 15,
+                "375ml": 10,
+                "750ml": 10
+            },
+            "The Indian Edit Whiskey": {
+                "180ml": 5
+            },
+            "_TelegramSupplier": "Allied Blenders And Distillers Limited Tieup With Saaran Industries"
+        },
+        "AS25DC0971": {
+            "Aberfeldy 12 Yrs": {
+                "Full": 2
+            },
+            "Bacardi Ginger Rum": {
+                "375ml": 2,
+                "750ml": 3
+            },
+            "Bacardi Limon Rum": {
+                "180ml": 20,
+                "375ml": 20,
+                "750ml": 10
+            },
+            "Bacardi Mango Chilli Rum": {
+                "180ml": 20,
+                "375ml": 15,
+                "750ml": 10
+            },
+            "Bacardi White Rum": {
+                "180ml": 6,
+                "375ml": 4,
+                "750ml": 5
+            },
+            "Black By Bacardi Rum": {
+                "180ml": 25,
+                "375ml": 25,
+                "750ml": 25
+            },
+            "Bombay Sapphire Gin": {
+                "Quarter": 5
+            },
+            "Breezer Blackberry": {
+                "Stubby": 15
+            },
+            "Breezer Blueberry": {
+                "Stubby": 10
+            },
+            "Breezer Bold Guava Chilli": {
+                "Stubby": 10
+            },
+            "Breezer Bold Lime & Lager": {
+                "Stubby": 7
+            },
+            "Breezer Jamaican": {
+                "Stubby": 15
+            },
+            "Camino Tequila": {
+                "750ml": 3
+            },
+            "Grey Goose": {
+                "Full": 3
+            },
+            "William Lawson": {
+                "180ml": 2,
+                "750ml": 3
+            },
+            "_TelegramSupplier": "Bacardi India Pvt. Ltd."
+        },
         "NL01AE7158": {
             "Royal Stag": {
                 "180ml": 450,
                 "375ml": 100
             },
             "_TelegramSupplier": "Pernod Ricard India Pvt. Ltd. Tie Up With Aroma India Pvt. Ltd."
+        },
+        "NL01AF3950": {
+            "Alpha Star Whiskey": {
+                "180ml": 150,
+                "375ml": 75,
+                "750ml": 25
+            },
+            "McDowell's Rum": {
+                "375ml": 100,
+                "750ml": 200
+            },
+            "_TelegramSupplier": "United Spirits Ltd. Tie Up Holder Of Spey Bottlers Pvt. Ltd."
         },
         "RJ14GG5400": {
             "Tuborg Strong Supreme": {
