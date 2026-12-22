@@ -21460,6 +21460,22 @@
         }
     },
     "22-Dec-2026": {
+        "AS01LC5952": {
+            "Director's Special Black": {
+                "180ml": 135,
+                "375ml": 40,
+                "750ml": 20
+            },
+            "McDowell's Rum": {
+                "180ml": 300
+            },
+            "Signature": {
+                "180ml": 20,
+                "375ml": 20,
+                "750ml": 15
+            },
+            "_TelegramSupplier": "United Spirit Limited Tieup Holder Of BBBPL"
+        },
         "AS01MC5509": {
             "Simba": {
                 "Bottle": 380,
