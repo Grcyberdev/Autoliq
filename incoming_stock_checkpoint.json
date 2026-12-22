@@ -17438,11 +17438,11 @@
             "Glenlivet 12 Yrs": {
                 "Full": 10
             },
+            "Glenlivet 15 Yrs": {
+                "Full": 2
+            },
             "Jameson Black Barrel": {
                 "Full": 5
-            },
-            "THE GLENLIVET SINGLE MALT SCOTCH WHISKY AGED 15 YEARS": {
-                "Full": 2
             },
             "_TelegramSupplier": "Pernod Ricard India Private Limited"
         },
@@ -20700,22 +20700,22 @@
             "Camino Tequila": {
                 "750ml": 3
             },
-            "DEWAR`S BLENDED SCOTCH WHISKY AGED 15 YEARS": {
-                "750ml": 1
-            },
-            "DEWAR`S BLENDED SCOTCH WHISKY AGED 18 YEARS": {
-                "Full": 1
-            },
             "Dewar's 12 Yrs": {
                 "750ml": 1
+            },
+            "Dewar's 15 Yrs": {
+                "750ml": 1
+            },
+            "Dewar's 18 Yrs": {
+                "Full": 1
             },
             "Grey Goose": {
                 "Full": 3
             },
-            "Patron Silver Tequila": {
+            "Patron Reposado Tequila": {
                 "750ml": 1
             },
-            "TEQUILA PATRON REPOSADO": {
+            "Patron Silver Tequila": {
                 "750ml": 1
             },
             "William Lawson": {
@@ -21457,6 +21457,20 @@
             "Masti Special": {
                 "CA": 600
             }
+        }
+    },
+    "22-Dec-2026": {
+        "AS09BC1866": {
+            "Vinho Porto Port Wine": {
+                "375ml": 5,
+                "750ml": 20
+            },
+            "White Magic Orange Gin": {
+                "180ml": 100,
+                "375ml": 20,
+                "750ml": 5
+            },
+            "_TelegramSupplier": "Radiant Manufacturers Pvt. Ltd. (Bottling Unit)"
         }
     },
     "22-Jan-2026": {
