@@ -21460,6 +21460,38 @@
         }
     },
     "22-Dec-2026": {
+        "AS01MC5509": {
+            "Simba": {
+                "Bottle": 380,
+                "Can": 300
+            },
+            "_TelegramSupplier": "Sona Beverages Pvt. Ltd. Tie Up With Sunit Breweries"
+        },
+        "AS01PC6347": {
+            "Amrut Amalgam": {
+                "750ml": 2
+            },
+            "Amrut Fusion": {
+                "750ml": 3
+            },
+            "Amrut Two Indies Rum": {
+                "750ml": 5
+            },
+            "Amrut's Maqintosh": {
+                "180ml": 8,
+                "750ml": 15
+            },
+            "Fireball Cinnamon Whiskey": {
+                "750ml": 5
+            },
+            "PAUL JOHN INDIAN SINGLE MALT WHISKY BRILLIANCE": {
+                "750ml": 2
+            },
+            "Paul John Nirvana Single Malt": {
+                "750ml": 5
+            },
+            "_TelegramSupplier": "Parsan Brothers"
+        },
         "AS09BC1866": {
             "Vinho Porto Port Wine": {
                 "375ml": 5,
