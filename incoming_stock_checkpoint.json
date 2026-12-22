@@ -20611,6 +20611,14 @@
             },
             "_TelegramSupplier": "Aether Breweries Llp"
         },
+        "AS03AC8906": {
+            "Lords Whiskey": {
+                "180ml": 50,
+                "375ml": 100,
+                "750ml": 200
+            },
+            "_TelegramSupplier": "Associated Alcohol And Beverages Company"
+        },
         "AS03BC8344": {
             "Masti Special": {
                 "CA": 700
