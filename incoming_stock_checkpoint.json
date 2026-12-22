@@ -21468,6 +21468,9 @@
             "_TelegramSupplier": "Sona Beverages Pvt. Ltd. Tie Up With Sunit Breweries"
         },
         "AS01PC6347": {
+            "Ag 47 Malbec Shiraz": {
+                "750ml": 2
+            },
             "Amrut Amalgam": {
                 "750ml": 2
             },
@@ -21481,8 +21484,14 @@
                 "180ml": 8,
                 "750ml": 15
             },
+            "Cavicchioli Lambrusco Rosso Wine": {
+                "750ml": 5
+            },
             "Fireball Cinnamon Whiskey": {
                 "750ml": 5
+            },
+            "LaChica Tequila Blanco": {
+                "Full": 3
             },
             "PAUL JOHN INDIAN SINGLE MALT WHISKY BRILLIANCE": {
                 "750ml": 2
