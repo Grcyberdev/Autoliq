@@ -22273,6 +22273,53 @@
             },
             "_TelegramSupplier": "Raizel Industries Tie Up Holder On Behalf Of JIL"
         },
+        "AS01JC3496": {
+            "100 Pipers": {
+                "750ml": 5
+            },
+            "100 Pipers 12 Yrs": {
+                "750ml": 5
+            },
+            "Blender's Pride Exclusive": {
+                "180ml": 40,
+                "375ml": 30,
+                "750ml": 20
+            },
+            "Blender's Pride Four Elements": {
+                "180ml": 3,
+                "375ml": 2,
+                "750ml": 5
+            },
+            "Blender's Pride Reserve": {
+                "375ml": 20,
+                "750ml": 20
+            },
+            "Oaken Glow": {
+                "180ml": 30,
+                "375ml": 10,
+                "750ml": 10
+            },
+            "Royal Stag": {
+                "180ml": 130,
+                "375ml": 100,
+                "750ml": 25
+            },
+            "Royal Stag Barrel": {
+                "180ml": 25,
+                "375ml": 15
+            },
+            "Royal Stag Double Dark": {
+                "180ml": 10,
+                "375ml": 5,
+                "750ml": 10
+            },
+            "Xclamation Whiskey": {
+                "180ml": 15,
+                "375ml": 10,
+                "750ml": 5
+            },
+            "_TelegramSupplier": "Pernod Ricard India Pvt. Ltd. Tie Up With Aroma India Pvt. Ltd."
+        },
         "AS01LC6322": {
             "Royal Stag": {
                 "180ml": 400,
@@ -22336,6 +22383,13 @@
                 "Full": 2
             },
             "_TelegramSupplier": "Axis Enterprises"
+        },
+        "AS02CC8463": {
+            "McDowell's Rum": {
+                "180ml": 600,
+                "750ml": 300
+            },
+            "_TelegramSupplier": "United Spirit Limited Tieup Holder Of BBBPL"
         },
         "AS02CC9561": {
             "Iconiq Hippy": {
