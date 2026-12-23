@@ -22287,6 +22287,50 @@
             },
             "_TelegramSupplier": "United Spirits Limited"
         },
+        "AS02CC9561": {
+            "Iconiq Hippy": {
+                "180ml": 175
+            },
+            "Iconiq Vodka": {
+                "375ml": 20,
+                "750ml": 10
+            },
+            "Jolly Roger Rum": {
+                "180ml": 25,
+                "375ml": 15,
+                "750ml": 10
+            },
+            "Officer's Choice": {
+                "750ml": 50
+            },
+            "Officer's Choice pet": {
+                "180ml": 125,
+                "375ml": 25
+            },
+            "Sterling Reserve B7 Blended": {
+                "180ml": 15,
+                "375ml": 10,
+                "750ml": 10
+            },
+            "The Indian Edit Whiskey": {
+                "180ml": 2,
+                "750ml": 8
+            },
+            "_TelegramSupplier": "Allied Blenders And Distillers Limited Tieup With Saaran Industries"
+        },
+        "AS03AC8906": {
+            "Rhino Limon": {
+                "CA": 50
+            },
+            "Rhino No 1": {
+                "CA": 50
+            },
+            "Rhino Whiskey": {
+                "CA": 100,
+                "CS": 80
+            },
+            "_TelegramSupplier": "Associated Alcohol And Beverages Company"
+        },
         "AS03BC8122": {
             "Masti": {
                 "CA": 700
