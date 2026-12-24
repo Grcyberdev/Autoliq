@@ -23740,6 +23740,71 @@
             },
             "_TelegramSupplier": "Anheuser Busch Inbev India Limited"
         },
+        "AS01SC2794": {
+            "JW Red Label": {
+                "375ml": 25,
+                "750ml": 25
+            },
+            "_TelegramSupplier": "United Spirits Limited"
+        },
+        "AS01UC8610": {
+            "Imperial Black": {
+                "180ml": 150,
+                "375ml": 25,
+                "750ml": 25
+            },
+            "Imperial Blue": {
+                "180ml": 250,
+                "375ml": 75,
+                "750ml": 25
+            },
+            "_TelegramSupplier": "Tilaknagar Industries Ltd. Tie Up With NEDPL"
+        },
+        "AS25CC6754": {
+            "Absolut": {
+                "750ml": 10
+            },
+            "Absolut Raspberry": {
+                "750ml": 1
+            },
+            "Ballantines": {
+                "Quarter": 5
+            },
+            "Chivas Regal 12 Yrs": {
+                "Quarter": 8
+            },
+            "Chivas Regal 15 Yrs": {
+                "Full": 2
+            },
+            "Jameson": {
+                "Quarter": 10
+            },
+            "Jameson Black Barrel": {
+                "Full": 5
+            },
+            "Xclamation Vodka": {
+                "180ml": 5,
+                "375ml": 5
+            },
+            "_TelegramSupplier": "Pernod Ricard India Private Limited"
+        },
+        "NL01AA6145": {
+            "Alpha Star Whiskey": {
+                "180ml": 250,
+                "375ml": 45,
+                "750ml": 55
+            },
+            "McDowell's Double Oak Barrel": {
+                "180ml": 110,
+                "375ml": 30,
+                "750ml": 10
+            },
+            "McDowell's No 1 Old": {
+                "180ml": 35,
+                "750ml": 15
+            },
+            "_TelegramSupplier": "United Spirits Ltd. Tie Up Holder Of Spey Bottlers Pvt. Ltd."
+        },
         "NL01AF3277": {
             "8 PM Premium Black": {
                 "180ml": 15,
