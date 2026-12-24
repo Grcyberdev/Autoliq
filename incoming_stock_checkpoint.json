@@ -23730,6 +23730,12 @@
         }
     },
     "24-Dec-2026": {
+        "AS01HC2251": {
+            "Kingfisher Original Strong": {
+                "Bottle": 1400
+            },
+            "_TelegramSupplier": "United Breweries Ltd. Tie Up With Sunit Breweries Pvt. Ltd."
+        },
         "AS01KC3369": {
             "Budweiser": {
                 "Can": 200
@@ -23772,6 +23778,15 @@
             },
             "_TelegramSupplier": "Allied Blenders And Distillers Limited Tieup With Saaran Industries"
         },
+        "AS14AC4948": {
+            "Cherrapunji Gin": {
+                "750ml": 5
+            },
+            "Cherrapunji Sohiong Berries Gin": {
+                "750ml": 5
+            },
+            "_TelegramSupplier": "Mdh Beverages Private Limited"
+        },
         "AS25CC6754": {
             "Absolut": {
                 "750ml": 10
@@ -23799,6 +23814,42 @@
                 "375ml": 5
             },
             "_TelegramSupplier": "Pernod Ricard India Private Limited"
+        },
+        "AS25DC0971": {
+            "Bacardi Limon Rum": {
+                "180ml": 15,
+                "375ml": 10,
+                "750ml": 10
+            },
+            "Bacardi White Rum": {
+                "180ml": 5,
+                "375ml": 5,
+                "750ml": 10
+            },
+            "Black By Bacardi Rum": {
+                "180ml": 30,
+                "375ml": 25,
+                "750ml": 5
+            },
+            "Breezer Blackberry": {
+                "Stubby": 10
+            },
+            "Breezer Blueberry": {
+                "Stubby": 10
+            },
+            "Breezer Cranberry": {
+                "Stubby": 24
+            },
+            "Breezer Jamaican": {
+                "Stubby": 10
+            },
+            "Dewar's White Label": {
+                "375ml": 3
+            },
+            "William Lawson": {
+                "750ml": 3
+            },
+            "_TelegramSupplier": "Bacardi India Pvt. Ltd."
         },
         "NL01AA6145": {
             "Alpha Star Whiskey": {
