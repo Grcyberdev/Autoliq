@@ -23739,6 +23739,42 @@
                 "Can": 100
             },
             "_TelegramSupplier": "Anheuser Busch Inbev India Limited"
+        },
+        "NL01AF3277": {
+            "8 PM Premium Black": {
+                "180ml": 15,
+                "375ml": 10,
+                "750ml": 10
+            },
+            "After Dark": {
+                "180ml": 130,
+                "375ml": 60,
+                "750ml": 40
+            },
+            "Magic Moments": {
+                "180ml": 85,
+                "375ml": 30,
+                "750ml": 15
+            },
+            "Magic Moments Aam Panna Vodka": {
+                "375ml": 20,
+                "750ml": 5
+            },
+            "Magic Moments Green Apple": {
+                "180ml": 35,
+                "375ml": 10,
+                "750ml": 5
+            },
+            "Magic Moments Jamun": {
+                "180ml": 30,
+                "375ml": 15
+            },
+            "Magic Moments Lemon": {
+                "180ml": 20,
+                "375ml": 10,
+                "750ml": 5
+            },
+            "_TelegramSupplier": "Radico Khaitan Limited Tie Up With Pragati Liquor Industries"
         }
     },
     "24-Jan-2026": {
