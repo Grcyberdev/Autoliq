@@ -23736,6 +23736,14 @@
             },
             "_TelegramSupplier": "United Breweries Ltd. Tie Up With Sunit Breweries Pvt. Ltd."
         },
+        "AS01HC8757": {
+            "Old Monk Vatted": {
+                "180ml": 525,
+                "375ml": 225,
+                "750ml": 50
+            },
+            "_TelegramSupplier": "Anjali Alco Brew LLP Tieup With Himalayan Distillery"
+        },
         "AS01KC3369": {
             "Budweiser": {
                 "Can": 200
@@ -23850,6 +23858,46 @@
                 "750ml": 3
             },
             "_TelegramSupplier": "Bacardi India Pvt. Ltd."
+        },
+        "AS25FC8224": {
+            "Black & White": {
+                "180ml": 5,
+                "375ml": 5,
+                "750ml": 5
+            },
+            "Black Dog Centenary": {
+                "375ml": 1,
+                "750ml": 2
+            },
+            "Black Dog Triple Gold": {
+                "180ml": 1,
+                "375ml": 1,
+                "750ml": 3
+            },
+            "J & B": {
+                "750ml": 100
+            },
+            "JW Black Label": {
+                "750ml": 5
+            },
+            "JW Blue Label": {
+                "Full": 5
+            },
+            "JW Red Label": {
+                "375ml": 20,
+                "750ml": 24,
+                "Quarter": 3
+            },
+            "Royal Challenge American Pride": {
+                "180ml": 4
+            },
+            "Talisker 10 Yrs": {
+                "Full": 3
+            },
+            "Vat 69": {
+                "375ml": 3
+            },
+            "_TelegramSupplier": "United Spirits Limited"
         },
         "NL01AA6145": {
             "Alpha Star Whiskey": {
