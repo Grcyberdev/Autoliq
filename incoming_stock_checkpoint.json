@@ -23729,6 +23729,18 @@
             }
         }
     },
+    "24-Dec-2026": {
+        "AS01KC3369": {
+            "Budweiser": {
+                "Can": 200
+            },
+            "Budweiser Magnum": {
+                "Bottle": 200,
+                "Can": 100
+            },
+            "_TelegramSupplier": "Anheuser Busch Inbev India Limited"
+        }
+    },
     "24-Jan-2026": {
         "AS01MC3444": {
             "Jim Beam": {
