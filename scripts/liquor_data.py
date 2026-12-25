@@ -185,6 +185,7 @@ LIQUOR_NAME_MAPPING = {
     "DEWAR`S BLENDED SCOTCH WHISKY AGED 15 YEARS": "Dewar's 15 Yrs",
     "DEWAR`S BLENDED SCOTCH WHISKY AGED 18 YEARS": "Dewar's 18 Yrs",
     "THE GLENLIVET SINGLE MALT SCOTCH WHISKY AGED 15 YEARS": "Glenlivet 15 Yrs",
+    "PAUL JOHN INDIAN SINGLE MALT WHISKY BRILLIANCE": "Paul John Brilliance Single Malt",
     
     # --- Rums ---
     "BACARDI LIMON CLASSIC ORIGINAL CITRUS RUM": "Bacardi Limon Rum",
@@ -399,6 +400,9 @@ LIQUOR_NAME_MAPPING = {
     "CHERRAPUNJI EASTERN CRAFT GIN WITH SOHIONG BERRIES": "Cherrapunji Sohiong Berries Gin",
     "LOCA LOKA TEQUILA BLANCO": "Loca Loka Tequila",
     "TEQUILA PATRON REPOSADO": "Patron Reposado Tequila",
+    "ELJIMADOR TEQUILA BLANCO": "El Jimador Blanco Tequila",
+    "JAGERMEISTER ROCK MUSIC EDITION LIQUEUR": "Jagermeister Rock Music Edition",
+    "JAGERMEISTER TECHNO MUSIC EDITION LIQUEUR": "Jagermeister Techno Music Edition",
 
 
 
@@ -485,6 +489,7 @@ LIQUOR_NAME_MAPPING = {
     "BOTTEGA GOLD PROSECCO SPARKLING WINE": "Bottega Gold Prosecco Wine",
     "ARAUCO SAUVIGNON BLANC WHITE WINE": "Arauco Sauvignon Blanc White Wine",
     "TWO OCEANS CHARDONNAY DRY WHITE WINE": "Two Oceans Chardonnay White Wine",
+    "TRES PICOS BORSAO GARNACHA WINE": "Tres Picos Borsao Garnacha Wine",
     
 
 
