@@ -21509,7 +21509,7 @@
             "LaChica Tequila Blanco": {
                 "Full": 3
             },
-            "PAUL JOHN INDIAN SINGLE MALT WHISKY BRILLIANCE": {
+            "Paul John Brilliance Single Malt": {
                 "750ml": 2
             },
             "Paul John Nirvana Single Malt": {
@@ -22353,12 +22353,6 @@
             "Glenmorangie 12": {
                 "Full": 5
             },
-            "JAGERMEISTER ROCK MUSIC EDITION LIQUEUR": {
-                "750ml": 4
-            },
-            "JAGERMEISTER TECHNO MUSIC EDITION LIQUEUR": {
-                "750ml": 4
-            },
             "Jack Daniel's": {
                 "750ml": 15,
                 "Quarter": 5
@@ -22373,14 +22367,20 @@
                 "375ml": 1,
                 "750ml": 3
             },
+            "Jagermeister Rock Music Edition": {
+                "750ml": 4
+            },
+            "Jagermeister Techno Music Edition": {
+                "750ml": 4
+            },
             "Riunite Lambrusco Emilia Red Wine": {
                 "750ml": 3
             },
-            "TRES PICOS BORSAO GARNACHA WINE": {
-                "750ml": 2
-            },
             "Toki Suntory": {
                 "Full": 2
+            },
+            "Tres Picos Borsao Garnacha Wine": {
+                "750ml": 2
             },
             "_TelegramSupplier": "Axis Enterprises"
         },
