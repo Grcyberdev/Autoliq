@@ -25201,6 +25201,23 @@
                 "375ml": 10
             },
             "_TelegramSupplier": "Anjali Alco Brew Llp"
+        },
+        "NL01AF3950": {
+            "Alpha Star Whiskey": {
+                "180ml": 150,
+                "375ml": 25,
+                "750ml": 25
+            },
+            "McDowell's No 1 Old": {
+                "180ml": 75,
+                "375ml": 25,
+                "750ml": 25
+            },
+            "McDowell's Rum": {
+                "375ml": 100,
+                "750ml": 125
+            },
+            "_TelegramSupplier": "United Spirits Ltd. Tie Up Holder Of Spey Bottlers Pvt. Ltd."
         }
     },
     "25-Jan-2026": {
