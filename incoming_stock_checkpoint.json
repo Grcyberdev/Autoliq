@@ -26010,6 +26010,20 @@
         }
     },
     "26-Dec-2026": {
+        "AS01VC5877": {
+            "Rockford Imperial Reserve Whiskey": {
+                "750ml": 3
+            },
+            "Rockford Reserve": {
+                "180ml": 20,
+                "375ml": 15,
+                "750ml": 15
+            },
+            "Singhasan": {
+                "750ml": 2
+            },
+            "_TelegramSupplier": "Modi Distillery IMFL Wholesale Warehouse"
+        },
         "AS03BC8344": {
             "Masti Special": {
                 "CA": 600,
