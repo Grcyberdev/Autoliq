@@ -27010,6 +27010,38 @@
             }
         }
     },
+    "27-Dec-2026": {
+        "NL01AF3950": {
+            "Golden Oak": {
+                "180ml": 5,
+                "375ml": 5,
+                "750ml": 5
+            },
+            "Old Monk Coffee": {
+                "180ml": 25,
+                "375ml": 20,
+                "750ml": 5
+            },
+            "Old Monk Gold Reserve": {
+                "180ml": 20,
+                "375ml": 20,
+                "750ml": 10
+            },
+            "Old Monk Supreme": {
+                "750ml": 5
+            },
+            "Old Monk The Legend": {
+                "180ml": 20,
+                "750ml": 10
+            },
+            "Old Monk Vatted": {
+                "180ml": 400,
+                "375ml": 200,
+                "750ml": 50
+            },
+            "_TelegramSupplier": "Anjali Alco Brew LLP Tieup With Himalayan Distillery"
+        }
+    },
     "27-Jan-2026": {
         "AS01GC6794": {
             "AC Black Luxury": {
