@@ -27032,6 +27032,54 @@
             },
             "_TelegramSupplier": "Tilaknagar Industries Ltd. Tie-Up With Centenary Distilleries Pvt. Ltd."
         },
+        "AS01RC7739": {
+            "Oaksmith International": {
+                "180ml": 2,
+                "375ml": 600
+            },
+            "_TelegramSupplier": "Beam Global Spirits & Wine ( India ) Private Limited Wholesale Warehouse"
+        },
+        "AS01SC2794": {
+            "Baileys": {
+                "750ml": 3
+            },
+            "Black & White": {
+                "180ml": 7,
+                "375ml": 10,
+                "750ml": 10
+            },
+            "Black Dog Triple Gold": {
+                "180ml": 2,
+                "750ml": 3
+            },
+            "JW Black Label": {
+                "750ml": 10,
+                "Quarter": 5
+            },
+            "JW Double Black": {
+                "750ml": 5
+            },
+            "JW Red Label": {
+                "750ml": 10
+            },
+            "Smirnoff": {
+                "180ml": 5
+            },
+            "Smirnoff Minty Jamun Vodka": {
+                "180ml": 10,
+                "750ml": 5
+            },
+            "Smirnoff Mirchi Mango": {
+                "180ml": 25
+            },
+            "Tanqueray Gin": {
+                "750ml": 5
+            },
+            "Vat 69": {
+                "750ml": 10
+            },
+            "_TelegramSupplier": "United Spirits Limited"
+        },
         "NL01AF3950": {
             "Golden Oak": {
                 "180ml": 5,
