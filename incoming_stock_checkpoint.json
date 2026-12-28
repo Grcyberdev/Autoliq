@@ -28310,6 +28310,38 @@
             },
             "_TelegramSupplier": "United Spirit Limited Tieup Holder Of BBBPL"
         },
+        "AS01PC0693": {
+            "100 Pipers": {
+                "180ml": 5,
+                "375ml": 5,
+                "750ml": 5
+            },
+            "Blender's Pride Exclusive": {
+                "180ml": 20,
+                "375ml": 30,
+                "750ml": 15
+            },
+            "Oaken Glow": {
+                "375ml": 15,
+                "750ml": 10
+            },
+            "Royal Stag": {
+                "180ml": 185,
+                "375ml": 100,
+                "750ml": 60
+            },
+            "Royal Stag Barrel": {
+                "180ml": 35,
+                "375ml": 15,
+                "750ml": 15
+            },
+            "Royal Stag Double Dark": {
+                "180ml": 10,
+                "375ml": 15,
+                "750ml": 10
+            },
+            "_TelegramSupplier": "Pernod Ricard India Pvt. Ltd. Tie Up With Aroma India Pvt. Ltd."
+        },
         "AS03BC8401": {
             "He Man 9000": {
                 "Bottle": 1400
