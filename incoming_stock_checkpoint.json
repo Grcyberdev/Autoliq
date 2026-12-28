@@ -28396,6 +28396,25 @@
             },
             "_TelegramSupplier": "Allied Blenders And Distillers Limited Tieup With Saaran Industries"
         },
+        "AS12CC1173": {
+            "Kingfisher Lager": {
+                "Bottle": 100,
+                "Can": 55
+            },
+            "Kingfisher Original Strong": {
+                "Bottle": 375
+            },
+            "Kingfisher Ultra": {
+                "Bottle": 25,
+                "Can": 25,
+                "Pint": 50
+            },
+            "Kingfisher Ultra Max": {
+                "Bottle": 25,
+                "Can": 25
+            },
+            "_TelegramSupplier": "United Breweries Ltd. Tie Up With Sunit Breweries Pvt. Ltd."
+        },
         "AS25DC9946": {
             "Blender's Pride Reserve": {
                 "180ml": 70
