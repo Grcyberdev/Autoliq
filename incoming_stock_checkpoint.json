@@ -29566,6 +29566,33 @@
             }
         }
     },
+    "29-Dec-2026": {
+        "AS27C7025": {
+            "Jim Beam": {
+                "180ml": 2,
+                "750ml": 8
+            },
+            "Oaksmith Gold": {
+                "180ml": 10,
+                "375ml": 20,
+                "750ml": 20
+            },
+            "Oaksmith International": {
+                "375ml": 200
+            },
+            "Teachers 50": {
+                "180ml": 3,
+                "375ml": 5,
+                "750ml": 12
+            },
+            "Teachers Highland Cream": {
+                "180ml": 5,
+                "375ml": 15,
+                "750ml": 25
+            },
+            "_TelegramSupplier": "Beam Global Spirits & Wine ( India ) Private Limited Wholesale Warehouse"
+        }
+    },
     "29-Jan-2026": {
         "AS01FC8477": {
             "BP Exclusive": {
