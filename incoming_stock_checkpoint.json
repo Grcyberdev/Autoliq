@@ -29567,6 +29567,17 @@
         }
     },
     "29-Dec-2026": {
+        "AS01EC6089": {
+            "Budweiser": {
+                "Bottle": 75,
+                "Can": 125
+            },
+            "Budweiser Magnum": {
+                "Bottle": 100,
+                "Can": 100
+            },
+            "_TelegramSupplier": "Anheuser Busch Inbev India Limited"
+        },
         "AS01GC6794": {
             "AC Black Luxury": {
                 "180ml": 700,
@@ -29660,6 +29671,12 @@
             },
             "_TelegramSupplier": "Tilaknagar Industries Ltd. Tie Up With NEDPL"
         },
+        "AS01SC2794": {
+            "J & B": {
+                "750ml": 100
+            },
+            "_TelegramSupplier": "United Spirits Limited"
+        },
         "AS01UC8610": {
             "Imperial Black": {
                 "180ml": 450,
@@ -29709,6 +29726,12 @@
                 "CS": 80
             },
             "_TelegramSupplier": "Associated Alcohol And Beverages Company"
+        },
+        "AS03BC8344": {
+            "Masti": {
+                "CA": 700
+            },
+            "_TelegramSupplier": "Pragati Liquor Industries (A Unit Of J D Ventures Pvt. Ltd.)"
         },
         "AS25DC3817": {
             "After Dark": {
