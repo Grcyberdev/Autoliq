@@ -29567,6 +29567,67 @@
         }
     },
     "29-Dec-2026": {
+        "AS01DD3587": {
+            "Bacardi Limon Rum": {
+                "180ml": 40,
+                "375ml": 25,
+                "750ml": 15
+            },
+            "Bacardi Mango Chilli Rum": {
+                "180ml": 22,
+                "375ml": 18,
+                "750ml": 10
+            },
+            "Bacardi White Rum": {
+                "180ml": 5,
+                "375ml": 5,
+                "750ml": 5
+            },
+            "Black By Bacardi Rum": {
+                "180ml": 31,
+                "375ml": 20,
+                "750ml": 15
+            },
+            "Bombay Sapphire Gin": {
+                "750ml": 10
+            },
+            "Breezer Blackberry": {
+                "Stubby": 25
+            },
+            "Breezer Blueberry": {
+                "Stubby": 25
+            },
+            "Breezer Bold Guava Chilli": {
+                "Stubby": 15
+            },
+            "Breezer Bold Lime & Lager": {
+                "Stubby": 10
+            },
+            "Breezer Cranberry": {
+                "Stubby": 25
+            },
+            "Breezer Jamaican": {
+                "Stubby": 55
+            },
+            "Camino Tequila": {
+                "750ml": 2
+            },
+            "Dewar's Portuguese Smooth": {
+                "Full": 5
+            },
+            "Dewar's White Label": {
+                "180ml": 1,
+                "375ml": 1
+            },
+            "Teeling Whiskey": {
+                "Full": 3
+            },
+            "William Lawson": {
+                "180ml": 2,
+                "750ml": 5
+            },
+            "_TelegramSupplier": "Bacardi India Pvt. Ltd."
+        },
         "AS01EC6089": {
             "Budweiser": {
                 "Bottle": 75,
@@ -29619,6 +29680,14 @@
                 "750ml": 17
             },
             "_TelegramSupplier": "United Spirit Limited Tieup Holder Of BBBPL"
+        },
+        "AS01KC9061": {
+            "Imperial Black": {
+                "180ml": 400,
+                "375ml": 100,
+                "750ml": 50
+            },
+            "_TelegramSupplier": "Tilaknagar Industries Ltd. Tie Up With NEDPL"
         },
         "AS01MC3480": {
             "Blender's Pride Exclusive": {
