@@ -29599,6 +29599,13 @@
             },
             "_TelegramSupplier": "Tilaknagar Industries Ltd. Tie Up With NEDPL"
         },
+        "AS03BC5273": {
+            "Rhino No 1": {
+                "CA": 200,
+                "CS": 80
+            },
+            "_TelegramSupplier": "Associated Alcohol And Beverages Company"
+        },
         "AS27C7025": {
             "Jim Beam": {
                 "180ml": 2,
@@ -29631,6 +29638,12 @@
                 "750ml": 200
             },
             "_TelegramSupplier": "Anjali Alco Brew LLP Tieup With Himalayan Distillery"
+        },
+        "NL01L6323": {
+            "Kingfisher Original Strong": {
+                "Can": 1400
+            },
+            "_TelegramSupplier": "United Breweries Ltd. Tie Up With Sunit Breweries Pvt. Ltd."
         }
     },
     "29-Jan-2026": {
