@@ -29599,6 +29599,41 @@
             },
             "_TelegramSupplier": "Tilaknagar Industries Ltd. Tie Up With NEDPL"
         },
+        "AS01UC9868": {
+            "Oaksmith International": {
+                "750ml": 200
+            },
+            "_TelegramSupplier": "Beam Global Spirits & Wine ( India ) Private Limited Wholesale Warehouse"
+        },
+        "AS02CC9204": {
+            "Iconiq Hippy": {
+                "180ml": 50
+            },
+            "Iconiq Vodka": {
+                "375ml": 25,
+                "750ml": 25
+            },
+            "Jolly Roger Rum": {
+                "180ml": 25,
+                "375ml": 15,
+                "750ml": 10
+            },
+            "Officer's Choice": {
+                "750ml": 75
+            },
+            "Officer's Choice pet": {
+                "180ml": 150,
+                "375ml": 75
+            },
+            "Sterling B7": {
+                "180ml": 25
+            },
+            "Sterling Reserve B7 Blended": {
+                "375ml": 15,
+                "750ml": 10
+            },
+            "_TelegramSupplier": "Allied Blenders And Distillers Limited Tieup With Saaran Industries"
+        },
         "AS03BC5273": {
             "Rhino No 1": {
                 "CA": 200,
