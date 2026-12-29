@@ -29575,6 +29575,75 @@
             },
             "_TelegramSupplier": "Raizel Industries Tie Up Holder On Behalf Of JIL"
         },
+        "AS01JC3307": {
+            "Antiquity Blue Ultra": {
+                "180ml": 5,
+                "375ml": 5,
+                "750ml": 5
+            },
+            "Director's Special Black": {
+                "180ml": 50,
+                "375ml": 30,
+                "750ml": 20
+            },
+            "MCDOWELL`S NO 1 CELEBRATION RUM": {
+                "180ml": 650,
+                "375ml": 200
+            },
+            "McDowell's No 1 Old": {
+                "180ml": 25,
+                "750ml": 25
+            },
+            "McDowell's Rum": {
+                "750ml": 300
+            },
+            "Royal Challenge": {
+                "180ml": 24,
+                "375ml": 30,
+                "750ml": 30
+            },
+            "Signature": {
+                "180ml": 17,
+                "375ml": 17,
+                "750ml": 17
+            },
+            "_TelegramSupplier": "United Spirit Limited Tieup Holder Of BBBPL"
+        },
+        "AS01MC3480": {
+            "Blender's Pride Exclusive": {
+                "180ml": 30,
+                "375ml": 35,
+                "750ml": 35
+            },
+            "Blender's Pride Four Elements": {
+                "180ml": 3,
+                "375ml": 2
+            },
+            "Blender's Pride Reserve": {
+                "180ml": 45,
+                "375ml": 40,
+                "750ml": 40
+            },
+            "Oaken Glow": {
+                "180ml": 45,
+                "375ml": 15,
+                "750ml": 15
+            },
+            "Royal Stag": {
+                "750ml": 100
+            },
+            "Royal Stag Barrel": {
+                "180ml": 50,
+                "375ml": 50,
+                "750ml": 20
+            },
+            "Xclamation Whiskey": {
+                "180ml": 15,
+                "375ml": 5,
+                "750ml": 5
+            },
+            "_TelegramSupplier": "Pernod Ricard India Pvt. Ltd. Tie Up With Aroma India Pvt. Ltd."
+        },
         "AS01NC7524": {
             "Royal Stag": {
                 "180ml": 350,
