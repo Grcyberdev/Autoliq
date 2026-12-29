@@ -29641,6 +29641,38 @@
             },
             "_TelegramSupplier": "Associated Alcohol And Beverages Company"
         },
+        "AS25DC3817": {
+            "After Dark": {
+                "180ml": 120,
+                "375ml": 10,
+                "750ml": 20
+            },
+            "Magic Moments": {
+                "180ml": 85,
+                "375ml": 20,
+                "750ml": 20
+            },
+            "Magic Moments Aam Panna Vodka": {
+                "180ml": 50,
+                "375ml": 20,
+                "750ml": 5
+            },
+            "Magic Moments Green Apple": {
+                "180ml": 55,
+                "375ml": 10,
+                "750ml": 10
+            },
+            "Magic Moments Jamun": {
+                "180ml": 30,
+                "375ml": 20
+            },
+            "Magic Moments Lemon": {
+                "180ml": 45,
+                "375ml": 20,
+                "750ml": 10
+            },
+            "_TelegramSupplier": "Radico Khaitan Limited Tie Up With Pragati Liquor Industries"
+        },
         "AS27C7025": {
             "Jim Beam": {
                 "180ml": 2,
@@ -29679,6 +29711,13 @@
                 "Can": 1400
             },
             "_TelegramSupplier": "United Breweries Ltd. Tie Up With Sunit Breweries Pvt. Ltd."
+        },
+        "RJ14GG5202": {
+            "Tuborg Strong Supreme": {
+                "Bottle": 1000,
+                "Can": 200
+            },
+            "_TelegramSupplier": "Carlsberg India Ltd. Tie Up With Brahmaputra Breweries Llp"
         }
     },
     "29-Jan-2026": {
