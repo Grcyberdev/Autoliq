@@ -30876,6 +30876,21 @@
         }
     },
     "30-Dec-2026": {
+        "AS01UC8611": {
+            "Blue Lagoon Orange Gin": {
+                "180ml": 25
+            },
+            "Imperial Black": {
+                "180ml": 275,
+                "375ml": 50
+            },
+            "Imperial Blue": {
+                "180ml": 100,
+                "375ml": 50,
+                "750ml": 50
+            },
+            "_TelegramSupplier": "Tilaknagar Industries Ltd. Tie Up With NEDPL"
+        },
         "NL01AJ9894": {
             "Raven Cabernet": {
                 "750ml": 20
