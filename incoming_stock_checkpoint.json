@@ -30917,6 +30917,22 @@
             },
             "_TelegramSupplier": "Associated Alcohol And Beverages Company"
         },
+        "NL01AF6253": {
+            "MCDOWELL`S NO 1 CELEBRATION RUM": {
+                "180ml": 225,
+                "375ml": 50
+            },
+            "McDowell's Double Oak Barrel": {
+                "180ml": 15,
+                "375ml": 10
+            },
+            "McDowell's No 1 Old": {
+                "180ml": 175,
+                "375ml": 35,
+                "750ml": 40
+            },
+            "_TelegramSupplier": "United Spirits Ltd. Tie Up Holder Of Spey Bottlers Pvt. Ltd."
+        },
         "NL01AJ9894": {
             "Raven Cabernet": {
                 "750ml": 20
