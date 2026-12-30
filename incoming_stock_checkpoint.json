@@ -30875,6 +30875,22 @@
             }
         }
     },
+    "30-Dec-2026": {
+        "NL01AJ9894": {
+            "Raven Cabernet": {
+                "750ml": 20
+            },
+            "Takin Red Wine": {
+                "375ml": 20,
+                "750ml": 60
+            },
+            "Zumzin Peach Wine": {
+                "375ml": 75,
+                "750ml": 225
+            },
+            "_TelegramSupplier": "M/S Army Welfare Project Limited"
+        }
+    },
     "30-Jan-2026": {
         "AS01DD3587": {
             "Jim Beam": {
