@@ -30876,6 +30876,14 @@
         }
     },
     "30-Dec-2026": {
+        "AS01EC8141": {
+            "Royal Stag": {
+                "180ml": 775,
+                "375ml": 250,
+                "750ml": 75
+            },
+            "_TelegramSupplier": "Pernod Ricard India Pvt. Ltd. Tie Up With Aroma India Pvt. Ltd."
+        },
         "AS01UC8611": {
             "Blue Lagoon Orange Gin": {
                 "180ml": 25
@@ -30890,6 +30898,14 @@
                 "750ml": 50
             },
             "_TelegramSupplier": "Tilaknagar Industries Ltd. Tie Up With NEDPL"
+        },
+        "AS03CC8606": {
+            "Lords Whiskey": {
+                "180ml": 100,
+                "375ml": 100,
+                "750ml": 150
+            },
+            "_TelegramSupplier": "Associated Alcohol And Beverages Company"
         },
         "NL01AJ9894": {
             "Raven Cabernet": {
