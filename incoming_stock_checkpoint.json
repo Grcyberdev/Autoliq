@@ -30894,6 +30894,13 @@
             },
             "_TelegramSupplier": "Allied Blenders And Distillers Limited Tieup With Saaran Industries"
         },
+        "AS01MC6528": {
+            "Godfather Select": {
+                "Bottle": 380,
+                "Can": 300
+            },
+            "_TelegramSupplier": "Devans Modern Breweries Ltd. Tie Up With Brahmaputra Breweries Llp"
+        },
         "AS01UC8611": {
             "Blue Lagoon Orange Gin": {
                 "180ml": 25
@@ -30946,6 +30953,12 @@
                 "750ml": 225
             },
             "_TelegramSupplier": "M/S Army Welfare Project Limited"
+        },
+        "WB270491": {
+            "Kingfisher Original Strong": {
+                "Can": 1400
+            },
+            "_TelegramSupplier": "United Breweries Ltd. Tie Up With Sunit Breweries Pvt. Ltd."
         }
     },
     "30-Jan-2026": {
