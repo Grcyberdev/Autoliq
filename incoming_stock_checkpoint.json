@@ -30972,6 +30972,18 @@
             },
             "_TelegramSupplier": "Associated Alcohol And Beverages Company"
         },
+        "AS11DC8689": {
+            "Absolut": {
+                "750ml": 15
+            },
+            "Ballantines": {
+                "Quarter": 25
+            },
+            "Jameson": {
+                "750ml": 100
+            },
+            "_TelegramSupplier": "Pernod Ricard India Private Limited"
+        },
         "AS25DC3767": {
             "Masti": {
                 "CA": 400,
