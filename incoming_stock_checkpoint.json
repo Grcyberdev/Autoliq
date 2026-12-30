@@ -30991,6 +30991,23 @@
             },
             "_TelegramSupplier": "Pragati Liquor Industries (A Unit Of J D Ventures Pvt. Ltd.)"
         },
+        "AS25EC4977": {
+            "Budweiser": {
+                "Can": 50
+            },
+            "Budweiser Magnum": {
+                "Can": 100
+            },
+            "Corona": {
+                "Can": 15,
+                "Pint": 50
+            },
+            "Hoegaarden Witbier": {
+                "Can": 10,
+                "Pint": 25
+            },
+            "_TelegramSupplier": "Anheuser Busch Inbev India Limited"
+        },
         "ML05Z2670": {
             "Blender's Pride Reserve": {
                 "180ml": 15,
