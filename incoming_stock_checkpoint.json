@@ -30952,6 +30952,25 @@
             },
             "_TelegramSupplier": "Associated Alcohol And Beverages Company"
         },
+        "ML05Z2670": {
+            "Blender's Pride Reserve": {
+                "180ml": 15,
+                "375ml": 15,
+                "750ml": 10
+            },
+            "Royal Stag": {
+                "180ml": 300,
+                "375ml": 150,
+                "750ml": 145,
+                "HE": 250
+            },
+            "Xclamation Whiskey": {
+                "180ml": 125,
+                "375ml": 50,
+                "750ml": 40
+            },
+            "_TelegramSupplier": "Pernod Ricard India Pvt. Ltd. Tie Up With Aroma India Pvt. Ltd."
+        },
         "NL01AF6253": {
             "MCDOWELL`S NO 1 CELEBRATION RUM": {
                 "180ml": 225,
