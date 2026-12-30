@@ -30884,6 +30884,27 @@
             },
             "_TelegramSupplier": "Pernod Ricard India Pvt. Ltd. Tie Up With Aroma India Pvt. Ltd."
         },
+        "AS01KC9068": {
+            "Old Monk Coffee": {
+                "180ml": 20,
+                "375ml": 25,
+                "750ml": 15
+            },
+            "Old Monk Gold Reserve": {
+                "180ml": 10,
+                "375ml": 10,
+                "750ml": 10
+            },
+            "Old Monk The Legend": {
+                "750ml": 10
+            },
+            "Old Monk Vatted": {
+                "180ml": 400,
+                "375ml": 200,
+                "750ml": 100
+            },
+            "_TelegramSupplier": "Anjali Alco Brew LLP Tieup With Himalayan Distillery"
+        },
         "AS01MC1439": {
             "Officer's Choice": {
                 "750ml": 50
