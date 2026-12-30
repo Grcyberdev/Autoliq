@@ -30922,6 +30922,14 @@
             },
             "_TelegramSupplier": "Devans Modern Breweries Ltd. Tie Up With Brahmaputra Breweries Llp"
         },
+        "AS01NC1686": {
+            "Imperial Blue": {
+                "180ml": 475,
+                "375ml": 50,
+                "750ml": 25
+            },
+            "_TelegramSupplier": "Tilaknagar Industries Ltd. Tie Up With NEDPL"
+        },
         "AS01PC0734": {
             "J & B": {
                 "180ml": 100,
@@ -30963,6 +30971,13 @@
                 "750ml": 150
             },
             "_TelegramSupplier": "Associated Alcohol And Beverages Company"
+        },
+        "AS25DC3767": {
+            "Masti": {
+                "CA": 400,
+                "CS": 300
+            },
+            "_TelegramSupplier": "Pragati Liquor Industries (A Unit Of J D Ventures Pvt. Ltd.)"
         },
         "ML05Z2670": {
             "Blender's Pride Reserve": {
