@@ -32479,6 +32479,28 @@
             },
             "_TelegramSupplier": "Allied Blenders And Distillers Limited Tieup With Saaran Industries"
         },
+        "AS17B4164": {
+            "Antiquity Blue Ultra": {
+                "180ml": 5,
+                "375ml": 5,
+                "750ml": 5
+            },
+            "Director's Special Black": {
+                "180ml": 135,
+                "375ml": 40,
+                "750ml": 20
+            },
+            "Royal Challenge": {
+                "180ml": 145,
+                "375ml": 80,
+                "750ml": 75
+            },
+            "Signature": {
+                "375ml": 20,
+                "750ml": 20
+            },
+            "_TelegramSupplier": "United Spirit Limited Tieup Holder Of BBBPL"
+        },
         "AS25FC1778": {
             "Black & White": {
                 "180ml": 20,
