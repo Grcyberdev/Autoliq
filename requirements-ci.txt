@@ -1,0 +1,14 @@
+# Slim CI dependencies for GitHub Actions (excludes unused fastapi/uvicorn/pandas/openpyxl/pytesseract)
+selenium==4.36.0
+webdriver-manager>=4.0.0
+Pillow
+ddddocr
+opencv-python-headless
+numpy<2.0.0
+gspread==6.2.1
+google-auth==2.41.1
+requests==2.32.5
+PySocks==1.7.1
+python-dateutil==2.9.0.post0
+pytz==2025.2
+tzdata==2025.2

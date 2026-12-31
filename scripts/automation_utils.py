@@ -811,9 +811,12 @@ _FAILED_PROXIES = set()
 def ensure_active_proxy(force_refresh=False):
     """
     Verifies that the configured Indian proxy is alive and responsive to the Assam Excise portal.
-    If the proxy is dead or force_refresh is True, rotates through verified proxies in .active_proxy_pool
-    before falling back to a fresh scan, never re-picking an already failed proxy.
+    Respects static Oracle Cloud SSH tunnels (STATIC_INDIAN_PROXY=true).
+    Otherwise rotates through INDIAN_PROXY_POOL / .active_proxy_pool before falling back to a fresh scan.
     """
+    if os.environ.get("STATIC_INDIAN_PROXY") == "true" and os.environ.get("INDIAN_PROXY"):
+        return os.environ.get("INDIAN_PROXY")
+
     if os.environ.get("USE_INDIAN_PROXY") == "true":
         try:
             import find_indian_proxy
@@ -837,34 +840,46 @@ def ensure_active_proxy(force_refresh=False):
             print(f"   ⚠️ Current Indian proxy ({current_proxy}) is unresponsive or timed out.")
             _FAILED_PROXIES.add(current_proxy)
 
-        # 1. Try instant failover from pre-verified .active_proxy_pool
+        # 1. Try instant failover from INDIAN_PROXY_POOL env var + .active_proxy_pool file
+        pool_proxies = []
+        env_pool = os.environ.get("INDIAN_PROXY_POOL", "")
+        if env_pool:
+            pool_proxies.extend([p.strip() for p in env_pool.split(",") if p.strip()])
         pool_file = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".active_proxy_pool")
         if os.path.exists(pool_file):
             try:
                 with open(pool_file, "r") as pf:
-                    pool_proxies = [line.strip() for line in pf if line.strip()]
-                for cand in pool_proxies:
-                    if cand in _FAILED_PROXIES:
-                        continue
-                    res = find_indian_proxy.verify_single_proxy(cand)
-                    if res:
-                        os.environ["INDIAN_PROXY"] = cand
-                        try:
-                            with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".active_proxy"), "w") as af:
-                                af.write(cand)
-                        except Exception:
-                            pass
-                        print(f"   🏆 Instant failover to pool Indian proxy: {cand} (latency: {res[1]:.2f}s)")
-                        return cand
-                    else:
-                        _FAILED_PROXIES.add(cand)
+                    for line in pf:
+                        p = line.strip()
+                        if p and p not in pool_proxies:
+                            pool_proxies.append(p)
             except Exception as e_pool:
-                print(f"   ⚠️ Pool failover error: {e_pool}")
+                print(f"   ⚠️ Pool file read warning: {e_pool}")
 
-        # 2. Fallback: fresh scan
-        print("   🔄 Discovering fresh live Indian proxy...")
+        for cand in pool_proxies:
+            if cand in _FAILED_PROXIES:
+                continue
+            res = find_indian_proxy.verify_single_proxy(cand)
+            if res:
+                os.environ["INDIAN_PROXY"] = cand
+                try:
+                    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".active_proxy"), "w") as af:
+                        af.write(cand)
+                except Exception:
+                    pass
+                print(f"   🏆 Instant failover to pool Indian proxy: {cand} (latency: {res[1]:.2f}s)")
+                return cand
+            else:
+                _FAILED_PROXIES.add(cand)
+
+        # 2. Fallback: fresh 2-stage scan excluding already-failed proxies
+        print("   🔄 Discovering fresh live Indian proxy pool...")
         try:
-            new_proxy = find_indian_proxy.find_working_indian_proxy(max_candidates=250, max_workers=40)
+            new_proxy = find_indian_proxy.find_working_indian_proxy(
+                max_candidates=250,
+                max_workers=40,
+                exclude=_FAILED_PROXIES
+            )
             if new_proxy:
                 os.environ["INDIAN_PROXY"] = new_proxy
                 print(f"   🏆 Rotated to fresh Indian proxy: {new_proxy}")

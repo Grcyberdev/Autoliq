@@ -2,8 +2,6 @@ import os
 import sys
 import time
 import json
-import pandas as pd
-import pandas as pd
 try:
     import pyperclip
 except ImportError:

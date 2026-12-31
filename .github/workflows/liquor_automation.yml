@@ -37,11 +37,18 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: autoliq-automation-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   run-automation:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
-    
+    timeout-minutes: 20
+    env:
+      TZ: "Asia/Kolkata"
+      PYTHONUNBUFFERED: "1"
+
     steps:
       - name: Checkout Code
         uses: actions/checkout@v4
@@ -51,6 +58,7 @@ jobs:
         with:
           python-version: '3.12'
           cache: 'pip'
+          cache-dependency-path: requirements-ci.txt
 
       - name: Validate Python Syntax
         run: |
@@ -61,24 +69,56 @@ jobs:
         with:
           chrome-version: stable
 
-      - name: Install Xvfb (Virtual Framebuffer)
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y xvfb
-
-      - name: Install Python Dependencies
+      - name: Install Slim CI Python Dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install -r requirements.txt
+          pip install -r requirements-ci.txt
 
-      - name: Discover Verified Indian Proxy or Direct Connectivity
+      - name: Setup Oracle Cloud Static Indian SSH Proxy Tunnel (Optional)
+        env:
+          ORACLE_PROXY_HOST: ${{ secrets.ORACLE_PROXY_HOST }}
+          ORACLE_PROXY_USER: ${{ secrets.ORACLE_PROXY_USER }}
+          ORACLE_PROXY_SSH_KEY: ${{ secrets.ORACLE_PROXY_SSH_KEY }}
+        run: |
+          if [ -n "$ORACLE_PROXY_HOST" ] && [ -n "$ORACLE_PROXY_SSH_KEY" ]; then
+            echo "::add-mask::$ORACLE_PROXY_HOST"
+            mkdir -p ~/.ssh && chmod 700 ~/.ssh
+            printf '%s\n' "$ORACLE_PROXY_SSH_KEY" > ~/.ssh/oracle_proxy_id
+            chmod 600 ~/.ssh/oracle_proxy_id
+            PROXY_USER="${ORACLE_PROXY_USER:-ubuntu}"
+            if ssh -fN -D 127.0.0.1:1080 \
+              -i ~/.ssh/oracle_proxy_id \
+              -o StrictHostKeyChecking=no \
+              -o UserKnownHostsFile=/dev/null \
+              -o ExitOnForwardFailure=yes \
+              -o ServerAliveInterval=15 \
+              -o ServerAliveCountMax=3 \
+              -o ConnectTimeout=10 \
+              "${PROXY_USER}@${ORACLE_PROXY_HOST}"; then
+              sleep 2
+              if curl -k -s -L --connect-timeout 6 -m 12 --proxy socks5h://127.0.0.1:1080 "https://stateexcise.assam.gov.in/index.php/site/login" | grep -qiE "assam|excise|loginform|logincaptcha"; then
+                echo "✅ Oracle Cloud India SSH SOCKS5 tunnel verified (socks5://127.0.0.1:1080)."
+                echo "INDIAN_PROXY=socks5://127.0.0.1:1080" >> $GITHUB_ENV
+                echo "USE_INDIAN_PROXY=true" >> $GITHUB_ENV
+                echo "STATIC_INDIAN_PROXY=true" >> $GITHUB_ENV
+              else
+                echo "⚠️ Oracle SSH tunnel opened but portal check failed; falling back to public Indian proxy pool."
+              fi
+            else
+              echo "⚠️ Could not establish Oracle SSH tunnel; falling back to public Indian proxy pool."
+            fi
+          else
+            echo "ℹ️ Oracle Cloud static proxy not configured; using 2-stage Indian proxy pool discovery."
+          fi
+
+      - name: Discover 2-Stage Verified Indian Proxy Pool or Direct Connectivity
+        if: env.STATIC_INDIAN_PROXY != 'true'
         run: |
           python -u scripts/find_indian_proxy.py
 
       - name: Determine Run Mode
         id: mode
         run: |
-          # If triggered by schedule or push, default to 'Auto'
           if [[ "${{ github.event_name }}" == "schedule" || "${{ github.event_name }}" == "push" ]]; then
             echo "mode=Auto" >> $GITHUB_OUTPUT
             echo "Running in AUTO mode (${{ github.event_name }})."
@@ -128,9 +168,11 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           SCRAPER_API_KEY: ${{ secrets.SCRAPER_API_KEY }}
           INDIAN_PROXY: ${{ env.INDIAN_PROXY }}
+          INDIAN_PROXY_POOL: ${{ env.INDIAN_PROXY_POOL }}
           USE_INDIAN_PROXY: ${{ env.USE_INDIAN_PROXY }}
+          STATIC_INDIAN_PROXY: ${{ env.STATIC_INDIAN_PROXY }}
         run: |
-          xvfb-run -a python -u scripts/main_imfl.py --auto ${{ steps.dates.outputs.args }}
+          python -u scripts/main_imfl.py --auto --headless ${{ steps.dates.outputs.args }}
 
       - name: Run CS Automation
         if: "always() && !cancelled() && (steps.mode.outputs.mode == 'Auto' || steps.mode.outputs.mode == 'CS')"
@@ -142,9 +184,11 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           SCRAPER_API_KEY: ${{ secrets.SCRAPER_API_KEY }}
           INDIAN_PROXY: ${{ env.INDIAN_PROXY }}
+          INDIAN_PROXY_POOL: ${{ env.INDIAN_PROXY_POOL }}
           USE_INDIAN_PROXY: ${{ env.USE_INDIAN_PROXY }}
+          STATIC_INDIAN_PROXY: ${{ env.STATIC_INDIAN_PROXY }}
         run: |
-          xvfb-run -a python -u scripts/main_cs.py --auto ${{ steps.dates.outputs.args }}
+          python -u scripts/main_cs.py --auto --headless ${{ steps.dates.outputs.args }}
 
       - name: Commit and Push Checkpoint Changes
         if: "always() && !cancelled() && (steps.mode.outputs.mode == 'Auto' || steps.mode.outputs.mode == 'IMFL' || steps.mode.outputs.mode == 'CS')"
@@ -172,6 +216,8 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: debug-screenshots
+          retention-days: 5
+          if-no-files-found: ignore
           path: |
             *.png
             *.html
