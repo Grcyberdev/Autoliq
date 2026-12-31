@@ -32375,6 +32375,60 @@
             }
         }
     },
+    "31-Dec-2026": {
+        "AS01NC0393": {
+            "100 Pipers": {
+                "180ml": 5,
+                "375ml": 5,
+                "750ml": 5
+            },
+            "Blender's Pride Exclusive": {
+                "180ml": 50,
+                "750ml": 50
+            },
+            "Blender's Pride Four Elements": {
+                "375ml": 5,
+                "750ml": 5
+            },
+            "Blender's Pride Reserve": {
+                "375ml": 15,
+                "750ml": 20
+            },
+            "Royal Stag": {
+                "180ml": 175,
+                "375ml": 100,
+                "750ml": 40
+            },
+            "Royal Stag Barrel": {
+                "180ml": 25,
+                "375ml": 25,
+                "750ml": 25
+            },
+            "_TelegramSupplier": "Pernod Ricard India Pvt. Ltd. Tie Up With Aroma India Pvt. Ltd."
+        },
+        "AS05BC0699": {
+            "Iconiq Hippy": {
+                "180ml": 200
+            },
+            "Iconiq Vodka": {
+                "375ml": 90,
+                "750ml": 75
+            },
+            "Officer's Choice": {
+                "750ml": 50
+            },
+            "Sterling Reserve B7 Blended": {
+                "180ml": 25,
+                "375ml": 25,
+                "750ml": 15
+            },
+            "The Indian Edit Whiskey": {
+                "180ml": 10,
+                "750ml": 10
+            },
+            "_TelegramSupplier": "Allied Blenders And Distillers Limited Tieup With Saaran Industries"
+        }
+    },
     "31-Jan-2026": {
         "AS01DD1050": {
             "Aristocrat Premium": {
