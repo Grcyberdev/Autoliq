@@ -32410,6 +32410,13 @@
             },
             "_TelegramSupplier": "Radico Khaitan Limited Tie Up With Pragati Liquor Industries"
         },
+        "AS01KC6808": {
+            "Simba": {
+                "Bottle": 500,
+                "Can": 180
+            },
+            "_TelegramSupplier": "Sona Beverages Pvt. Ltd. Tie Up With Sunit Breweries"
+        },
         "AS01NC0393": {
             "100 Pipers": {
                 "180ml": 5,
@@ -32439,6 +32446,16 @@
                 "750ml": 25
             },
             "_TelegramSupplier": "Pernod Ricard India Pvt. Ltd. Tie Up With Aroma India Pvt. Ltd."
+        },
+        "AS01TC2021": {
+            "KD 50 Rum": {
+                "750ml": 25
+            },
+            "KD 50 Whiskey": {
+                "375ml": 175,
+                "750ml": 200
+            },
+            "_TelegramSupplier": "Saaran Industries"
         },
         "AS05BC0699": {
             "Iconiq Hippy": {
@@ -32518,6 +32535,37 @@
                 "750ml": 50
             },
             "_TelegramSupplier": "Tilaknagar Industries Ltd. Tie Up With NEDPL"
+        },
+        "MH05GR0729": {
+            "FOUR SEASONS SHIRAZ": {
+                "375ml": 5,
+                "750ml": 55
+            },
+            "Zinzi Red": {
+                "375ml": 10,
+                "750ml": 40
+            },
+            "Zinzi White Wine": {
+                "375ml": 5,
+                "750ml": 5
+            },
+            "_TelegramSupplier": "Four Seasons Wines Ltd."
+        },
+        "ML05AC7824": {
+            "Alpha Star Whiskey": {
+                "180ml": 275,
+                "375ml": 100,
+                "750ml": 50
+            },
+            "McDowell's Double Oak Barrel": {
+                "180ml": 50,
+                "375ml": 15,
+                "750ml": 10
+            },
+            "McDowell's No 1 Old": {
+                "180ml": 50
+            },
+            "_TelegramSupplier": "United Spirits Ltd. Tie Up Holder Of Spey Bottlers Pvt. Ltd."
         }
     },
     "31-Jan-2026": {
