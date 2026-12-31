@@ -32429,8 +32429,46 @@
             "_TelegramSupplier": "Allied Blenders And Distillers Limited Tieup With Saaran Industries"
         },
         "AS25FC1778": {
+            "Black & White": {
+                "180ml": 20,
+                "375ml": 20,
+                "750ml": 25
+            },
+            "Black Dog Centenary": {
+                "180ml": 1,
+                "375ml": 2,
+                "750ml": 3
+            },
             "J & B": {
                 "750ml": 350
+            },
+            "JW Double Black": {
+                "750ml": 10
+            },
+            "JW Red Label": {
+                "750ml": 30,
+                "Quarter": 3
+            },
+            "Royal Challenge American Pride": {
+                "180ml": 5
+            },
+            "Smirnoff Green Apple": {
+                "180ml": 2
+            },
+            "Smirnoff Minty Jamun Vodka": {
+                "180ml": 30,
+                "750ml": 20
+            },
+            "Smirnoff Mirchi Mango": {
+                "180ml": 30,
+                "750ml": 20
+            },
+            "Talisker 10 Yrs": {
+                "Full": 5
+            },
+            "Vat 69": {
+                "180ml": 3,
+                "750ml": 3
             },
             "_TelegramSupplier": "United Spirits Limited"
         },
