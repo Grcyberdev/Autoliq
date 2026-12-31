@@ -32376,6 +32376,40 @@
         }
     },
     "31-Dec-2026": {
+        "AS01HC0109": {
+            "8 PM Premium Black": {
+                "180ml": 10,
+                "375ml": 15,
+                "750ml": 5
+            },
+            "After Dark": {
+                "375ml": 25,
+                "750ml": 25
+            },
+            "Magic Moments": {
+                "180ml": 50,
+                "375ml": 10
+            },
+            "Magic Moments Aam Panna Vodka": {
+                "180ml": 35,
+                "375ml": 15,
+                "750ml": 5
+            },
+            "Magic Moments Green Apple": {
+                "180ml": 20,
+                "750ml": 5
+            },
+            "Magic Moments Jamun": {
+                "180ml": 25,
+                "375ml": 5
+            },
+            "Magic Moments Lemon": {
+                "180ml": 25,
+                "375ml": 20,
+                "750ml": 5
+            },
+            "_TelegramSupplier": "Radico Khaitan Limited Tie Up With Pragati Liquor Industries"
+        },
         "AS01NC0393": {
             "100 Pipers": {
                 "180ml": 5,
