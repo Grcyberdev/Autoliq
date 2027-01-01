@@ -519,8 +519,8 @@ try:
     else:
         start_of_month = today.replace(day=1)
         if today.day <= 3:
-            last_day_prev = today.replace(day=1) - timedelta(days=1)
-            start_of_month = last_day_prev.replace(day=1)
+            # Look back 5 days across month/year boundary instead of entire previous month
+            start_of_month = today - timedelta(days=5)
     
     
     def select_date(target_date):
@@ -573,6 +573,7 @@ try:
         
         # Track which trucks we have already reset in this session to avoid clearing them if they appear again (e.g. merge rows)
         scraped_trucks_session = set()
+        out_of_range_skipped = 0
 
         for row_data in all_rows_data:
             if not row_data:
@@ -584,14 +585,21 @@ try:
 
             # Check for start of a new truck entry (Row starts with a digit, has supplier and valid date)
             is_new_truck_row = False
+            parsed_row_date = None
             if row_data[0].isdigit() and len(row_data) > 7 and row_data[1]:
                 try:
-                    datetime.strptime(row_data[7].strip(), "%d-%b-%Y")
+                    parsed_row_date = datetime.strptime(row_data[7].strip(), "%d-%b-%Y").date()
                     is_new_truck_row = True
                 except (ValueError, IndexError):
                     is_new_truck_row = False
 
             if is_new_truck_row:
+                # HARD GUARD: Discard rows outside requested [start_of_month, today] range (protects against portal ignoring date filter on cross-year queries)
+                if parsed_row_date < start_of_month.date() or parsed_row_date > today.date():
+                    current_supplier_info = {}
+                    liquor_types_for_current_truck = []
+                    out_of_range_skipped += 1
+                    continue
                 original_supplier_name = row_data[1]
                 short_supplier_name = get_short_supplier_name(original_supplier_name)
                 
@@ -960,6 +968,16 @@ try:
         else:
             new_rows.append(r)
             sheet_rows_to_insert.append(sheet_row_to_insert)
+
+    if out_of_range_skipped > 0:
+        print(f"🛡️ Date-range guard skipped {out_of_range_skipped} out-of-range portal truck(s) outside {start_of_month.strftime('%d-%b-%Y')}..{today.strftime('%d-%b-%Y')}.")
+
+    # CIRCUIT BREAKER: Prevent mass duplicate/historical flood in automated runs
+    MAX_AUTO_NEW_ROWS = 35
+    if not args.start_date and len(new_rows) > MAX_AUTO_NEW_ROWS:
+        print(f"🚨 CIRCUIT BREAKER TRIGGERED: {len(new_rows)} new rows detected in a single Auto-Mode run (limit={MAX_AUTO_NEW_ROWS}). Aborting Sheets insert & Telegram notifications to prevent flood!")
+        driver.quit()
+        sys.exit(1)
 
     # 0. Ensure Row 1 headers include PermitNumber (Col J) & PassNumber (Col K) before any updates or inserts
     if updates_to_push or new_rows:
