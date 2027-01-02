@@ -382,6 +382,24 @@
             }
         }
     },
+    "02-Jan-2027": {
+        "AS01GC6794": {
+            "AC Black Luxury": {
+                "180ml": 625,
+                "375ml": 150,
+                "750ml": 125
+            },
+            "_TelegramSupplier": "Raizel Industries Tie Up Holder On Behalf Of JIL"
+        },
+        "AS12CC5652": {
+            "Old Monk Vatted": {
+                "180ml": 500,
+                "375ml": 200,
+                "750ml": 100
+            },
+            "_TelegramSupplier": "Anjali Alco Brew LLP Tieup With Himalayan Distillery"
+        }
+    },
     "02-Jul-2026": {
         "AS01MC3444": {
             "Oaksmith International": {
